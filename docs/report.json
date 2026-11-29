@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-27T05:27:55+00:00",
+ "generated_at": "2026-11-29T05:23:13+00:00",
  "sources": {
   "mongabay": {
    "status": "ok",
@@ -75,97 +75,45 @@
   }
  },
  "dropped": {
-  "no_topic_match": 331,
-  "alarm": 19,
-  "not_an_article": 4,
-  "no_solution_signal": 45,
-  "conflict": 28,
+  "no_topic_match": 333,
+  "conflict": 29,
+  "alarm": 20,
+  "repeated": 15,
+  "no_solution_signal": 46,
   "explainer_not_news": 7,
-  "repeated": 13,
+  "fringe": 9,
   "research_paper_not_news": 4,
   "superlative": 1,
-  "marketing": 12,
-  "fringe": 8,
-  "hemp_out_of_scope": 1,
+  "marketing": 10,
+  "not_an_article": 1,
+  "hemp_out_of_scope": 2,
   "off_topic_or_product": 1,
   "near_duplicate": 2,
-  "carried_over_candidates": 9,
-  "below_threshold": 57
+  "carried_over_candidates": 10,
+  "below_threshold": 60
  },
  "note": "Selection is heuristic: it reads only title, summary, date and source.",
  "chosen": [
-  {
-   "title": "The Six Biggest Takeaways From COP31, Which Ended Without an Agreement After Talks Broke Down",
-   "source_id": "smithsonian",
-   "group": "policy",
-   "score": 8,
-   "parts": {},
-   "confirmed_by": []
-  },
   {
    "title": "Suit alleges Louisiana land deal between SpaceX and ExxonMobil violates open meetings law",
    "source_id": "guardianenv",
    "group": "policy",
    "score": 7,
-   "parts": {
-    "evidence": 2,
-    "scale": 1,
-    "recency": 2,
-    "confirmation": 0,
-    "concreteness": 2
-   },
+   "parts": {},
    "confirmed_by": []
-  },
-  {
-   "title": "Indigenous Hunters Drove Bison Off This Tall Cliff for 3,000 Years. It's Only the Second Buffalo Jump Ever Discovered in Texas",
-   "source_id": "smithsonian",
-   "group": "arch",
-   "score": 7,
-   "parts": {
-    "evidence": 0,
-    "scale": 1,
-    "recency": 2,
-    "confirmation": 2,
-    "concreteness": 2
-   },
-   "confirmed_by": [
-    "Archaeology Magazine (AIA)"
-   ]
   },
   {
    "title": "Cargill publicly backs EU deforestation law while lobbying to weaken it, probe finds",
    "source_id": "mongabay",
    "group": "policy",
    "score": 7,
-   "parts": {
-    "evidence": 2,
-    "scale": 2,
-    "recency": 2,
-    "confirmation": 0,
-    "concreteness": 1
-   },
-   "confirmed_by": []
-  },
-  {
-   "title": "Discovery of curse ritual in trash dump surprises Egyptologist: 'It must have been widespread in ancient Egypt'",
-   "source_id": "physorg_arch",
-   "group": "arch",
-   "score": 7,
    "parts": {},
    "confirmed_by": []
   },
   {
-   "title": "A 3-million-year-old child just made human evolution far more complicated",
-   "source_id": "sciencedaily_arch",
-   "group": "arch",
-   "score": 7,
-   "parts": {},
-   "confirmed_by": []
-  },
-  {
-   "title": "This strange creature lived 309 million years ago, long before the dinosaurs",
-   "source_id": "sciencedaily_arch",
-   "group": "arch",
+   "title": "The Six Biggest Takeaways From COP31, Which Ended Without an Agreement After Talks Broke Down",
+   "source_id": "smithsonian",
+   "group": "policy",
    "score": 7,
    "parts": {},
    "confirmed_by": []
@@ -174,21 +122,13 @@
    "title": "Coastal areas in England at risk of erosion to receive £11m in new funding",
    "source_id": "guardianenv",
    "group": "policy",
-   "score": 6,
+   "score": 5,
    "parts": {},
    "confirmed_by": []
   },
   {
    "title": "Cop31 draft text is attempt to ‘draw out parties’ to find agreement, president of talks says",
    "source_id": "guardianenv",
-   "group": "policy",
-   "score": 6,
-   "parts": {},
-   "confirmed_by": []
-  },
-  {
-   "title": "UN climate talks slammed by activists, leaders as fossil fuels go unmentioned in draft agreement",
-   "source_id": "mongabay",
    "group": "policy",
    "score": 5,
    "parts": {},
@@ -197,8 +137,8 @@
  ],
  "counts": {
   "candidates": 535,
-  "after_filters": 61,
-  "eligible": 11,
-  "chosen": 10
+  "after_filters": 57,
+  "eligible": 5,
+  "chosen": 5
  }
 }
