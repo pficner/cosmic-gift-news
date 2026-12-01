@@ -1,7 +1,31 @@
 {
- "generated_at": "2026-11-29T05:23:13+00:00",
- "count": 5,
+ "generated_at": "2026-12-01T06:38:00+00:00",
+ "count": 6,
  "items": [
+  {
+   "title": "Archaeologists cast deep net with global look at tuna fishing through time",
+   "source": "Phys.org (archaeology & fossils)",
+   "tier": "Specialist",
+   "group": "arch",
+   "date": "2026-11-30",
+   "link": "https://phys.org/news/2026-11-archaeologists-deep-net-global-tuna.html",
+   "snippet": "",
+   "score": 7,
+   "source_id": "physorg_arch",
+   "added": "2026-12-01"
+  },
+  {
+   "title": "The Six Biggest Takeaways From COP31, Which Ended Without an Agreement After Talks Broke Down",
+   "source": "Smithsonian Magazine",
+   "tier": "Editorial",
+   "group": "policy",
+   "date": "2026-11-24",
+   "link": "https://www.smithsonianmag.com/science-nature/the-six-biggest-takeaways-from-cop31-which-ended-without-an-agreement-after-talks-broke-down-180989933/",
+   "snippet": "",
+   "score": 8,
+   "source_id": "smithsonian",
+   "added": "2026-11-25"
+  },
   {
    "title": "Suit alleges Louisiana land deal between SpaceX and ExxonMobil violates open meetings law",
    "source": "Guardian Environment",
@@ -25,18 +49,6 @@
    "score": 7,
    "source_id": "mongabay",
    "added": "2026-11-27"
-  },
-  {
-   "title": "The Six Biggest Takeaways From COP31, Which Ended Without an Agreement After Talks Broke Down",
-   "source": "Smithsonian Magazine",
-   "tier": "Editorial",
-   "group": "policy",
-   "date": "2026-11-24",
-   "link": "https://www.smithsonianmag.com/science-nature/the-six-biggest-takeaways-from-cop31-which-ended-without-an-agreement-after-talks-broke-down-180989933/",
-   "snippet": "",
-   "score": 8,
-   "source_id": "smithsonian",
-   "added": "2026-11-25"
   },
   {
    "title": "Coastal areas in England at risk of erosion to receive £11m in new funding",

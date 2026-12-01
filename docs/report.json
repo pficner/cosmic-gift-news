@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-29T05:23:13+00:00",
+ "generated_at": "2026-12-01T06:38:00+00:00",
  "sources": {
   "mongabay": {
    "status": "ok",
@@ -75,39 +75,37 @@
   }
  },
  "dropped": {
-  "no_topic_match": 333,
-  "conflict": 29,
-  "alarm": 20,
-  "repeated": 15,
-  "no_solution_signal": 46,
-  "explainer_not_news": 7,
-  "fringe": 9,
-  "research_paper_not_news": 4,
+  "no_topic_match": 327,
+  "conflict": 33,
+  "fringe": 11,
+  "alarm": 16,
+  "explainer_not_news": 10,
+  "no_solution_signal": 45,
+  "research_paper_not_news": 5,
   "superlative": 1,
-  "marketing": 10,
+  "marketing": 11,
+  "off_topic_or_product": 2,
   "not_an_article": 1,
-  "hemp_out_of_scope": 2,
-  "off_topic_or_product": 1,
-  "near_duplicate": 2,
-  "carried_over_candidates": 10,
-  "below_threshold": 60
+  "hemp_out_of_scope": 3,
+  "repeated": 11,
+  "near_duplicate": 1,
+  "carried_over_candidates": 5,
+  "below_threshold": 57
  },
  "note": "Selection is heuristic: it reads only title, summary, date and source.",
  "chosen": [
   {
-   "title": "Suit alleges Louisiana land deal between SpaceX and ExxonMobil violates open meetings law",
-   "source_id": "guardianenv",
-   "group": "policy",
+   "title": "Archaeologists cast deep net with global look at tuna fishing through time",
+   "source_id": "physorg_arch",
+   "group": "arch",
    "score": 7,
-   "parts": {},
-   "confirmed_by": []
-  },
-  {
-   "title": "Cargill publicly backs EU deforestation law while lobbying to weaken it, probe finds",
-   "source_id": "mongabay",
-   "group": "policy",
-   "score": 7,
-   "parts": {},
+   "parts": {
+    "evidence": 2,
+    "scale": 2,
+    "recency": 2,
+    "confirmation": 0,
+    "concreteness": 1
+   },
    "confirmed_by": []
   },
   {
@@ -115,6 +113,22 @@
    "source_id": "smithsonian",
    "group": "policy",
    "score": 7,
+   "parts": {},
+   "confirmed_by": []
+  },
+  {
+   "title": "Suit alleges Louisiana land deal between SpaceX and ExxonMobil violates open meetings law",
+   "source_id": "guardianenv",
+   "group": "policy",
+   "score": 6,
+   "parts": {},
+   "confirmed_by": []
+  },
+  {
+   "title": "Cargill publicly backs EU deforestation law while lobbying to weaken it, probe finds",
+   "source_id": "mongabay",
+   "group": "policy",
+   "score": 6,
    "parts": {},
    "confirmed_by": []
   },
@@ -137,8 +151,8 @@
  ],
  "counts": {
   "candidates": 535,
-  "after_filters": 57,
-  "eligible": 5,
-  "chosen": 5
+  "after_filters": 59,
+  "eligible": 6,
+  "chosen": 6
  }
 }
