@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T06:38:00+00:00",
+ "generated_at": "2026-12-03T06:42:44+00:00",
  "sources": {
   "mongabay": {
    "status": "ok",
@@ -70,50 +70,77 @@
    "items": 10
   },
   "anthropocene": {
-   "status": "ok",
-   "items": 30
+   "status": "failed",
+   "reason": "ParseError: not well-formed (invalid token): line 1, column 119"
   }
  },
  "dropped": {
-  "no_topic_match": 327,
-  "conflict": 33,
-  "fringe": 11,
-  "alarm": 16,
-  "explainer_not_news": 10,
-  "no_solution_signal": 45,
-  "research_paper_not_news": 5,
-  "superlative": 1,
+  "no_topic_match": 312,
+  "alarm": 13,
+  "conflict": 30,
+  "fringe": 10,
+  "explainer_not_news": 5,
+  "no_solution_signal": 40,
   "marketing": 11,
-  "off_topic_or_product": 2,
+  "research_paper_not_news": 1,
+  "off_topic_or_product": 1,
   "not_an_article": 1,
-  "hemp_out_of_scope": 3,
-  "repeated": 11,
+  "repeated": 13,
+  "hemp_out_of_scope": 2,
   "near_duplicate": 1,
   "carried_over_candidates": 5,
-  "below_threshold": 57
+  "below_threshold": 63
  },
  "note": "Selection is heuristic: it reads only title, summary, date and source.",
  "chosen": [
+  {
+   "title": "Preprints are surging: how will science deal with the deluge?",
+   "source_id": "nature",
+   "group": "arch",
+   "score": 7,
+   "parts": {
+    "evidence": 2,
+    "scale": 0,
+    "recency": 2,
+    "confirmation": 1,
+    "concreteness": 2
+   },
+   "confirmed_by": []
+  },
+  {
+   "title": "The dynamic genomic prehistory of glacial western Europe",
+   "source_id": "nature",
+   "group": "arch",
+   "score": 7,
+   "parts": {
+    "evidence": 0,
+    "scale": 2,
+    "recency": 2,
+    "confirmation": 1,
+    "concreteness": 2
+   },
+   "confirmed_by": []
+  },
   {
    "title": "Archaeologists cast deep net with global look at tuna fishing through time",
    "source_id": "physorg_arch",
    "group": "arch",
    "score": 7,
+   "parts": {},
+   "confirmed_by": []
+  },
+  {
+   "title": "New plastics treaty document ‘reads like a wishlist for US and Saudis’, say critics",
+   "source_id": "guardianenv",
+   "group": "policy",
+   "score": 6,
    "parts": {
-    "evidence": 2,
+    "evidence": 1,
     "scale": 2,
     "recency": 2,
     "confirmation": 0,
     "concreteness": 1
    },
-   "confirmed_by": []
-  },
-  {
-   "title": "The Six Biggest Takeaways From COP31, Which Ended Without an Agreement After Talks Broke Down",
-   "source_id": "smithsonian",
-   "group": "policy",
-   "score": 7,
-   "parts": {},
    "confirmed_by": []
   },
   {
@@ -133,26 +160,18 @@
    "confirmed_by": []
   },
   {
-   "title": "Coastal areas in England at risk of erosion to receive £11m in new funding",
-   "source_id": "guardianenv",
+   "title": "The Six Biggest Takeaways From COP31, Which Ended Without an Agreement After Talks Broke Down",
+   "source_id": "smithsonian",
    "group": "policy",
-   "score": 5,
-   "parts": {},
-   "confirmed_by": []
-  },
-  {
-   "title": "Cop31 draft text is attempt to ‘draw out parties’ to find agreement, president of talks says",
-   "source_id": "guardianenv",
-   "group": "policy",
-   "score": 5,
+   "score": 6,
    "parts": {},
    "confirmed_by": []
   }
  ],
  "counts": {
-  "candidates": 535,
-  "after_filters": 59,
-  "eligible": 6,
-  "chosen": 6
+  "candidates": 505,
+  "after_filters": 66,
+  "eligible": 7,
+  "chosen": 7
  }
 }

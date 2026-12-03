@@ -1,7 +1,31 @@
 {
- "generated_at": "2026-12-01T06:38:00+00:00",
- "count": 6,
+ "generated_at": "2026-12-03T06:42:44+00:00",
+ "count": 7,
  "items": [
+  {
+   "title": "Preprints are surging: how will science deal with the deluge?",
+   "source": "Nature (news)",
+   "tier": "Primary",
+   "group": "arch",
+   "date": "2026-12-02",
+   "link": "https://www.nature.com/articles/d41586-026-03881-8",
+   "snippet": "",
+   "score": 7,
+   "source_id": "nature",
+   "added": "2026-12-03"
+  },
+  {
+   "title": "The dynamic genomic prehistory of glacial western Europe",
+   "source": "Nature (news)",
+   "tier": "Primary",
+   "group": "arch",
+   "date": "2026-12-02",
+   "link": "https://www.nature.com/articles/s41586-026-11193-0",
+   "snippet": "",
+   "score": 7,
+   "source_id": "nature",
+   "added": "2026-12-03"
+  },
   {
    "title": "Archaeologists cast deep net with global look at tuna fishing through time",
    "source": "Phys.org (archaeology & fossils)",
@@ -15,16 +39,16 @@
    "added": "2026-12-01"
   },
   {
-   "title": "The Six Biggest Takeaways From COP31, Which Ended Without an Agreement After Talks Broke Down",
-   "source": "Smithsonian Magazine",
+   "title": "New plastics treaty document ‘reads like a wishlist for US and Saudis’, say critics",
+   "source": "Guardian Environment",
    "tier": "Editorial",
    "group": "policy",
-   "date": "2026-11-24",
-   "link": "https://www.smithsonianmag.com/science-nature/the-six-biggest-takeaways-from-cop31-which-ended-without-an-agreement-after-talks-broke-down-180989933/",
+   "date": "2026-12-02",
+   "link": "https://www.theguardian.com/environment/2026/dec/02/new-plastics-treaty-document-reads-like-a-wishlist-for-us-and-saudis-say-critics",
    "snippet": "",
-   "score": 8,
-   "source_id": "smithsonian",
-   "added": "2026-11-25"
+   "score": 6,
+   "source_id": "guardianenv",
+   "added": "2026-12-03"
   },
   {
    "title": "Suit alleges Louisiana land deal between SpaceX and ExxonMobil violates open meetings law",
@@ -51,28 +75,16 @@
    "added": "2026-11-27"
   },
   {
-   "title": "Coastal areas in England at risk of erosion to receive £11m in new funding",
-   "source": "Guardian Environment",
+   "title": "The Six Biggest Takeaways From COP31, Which Ended Without an Agreement After Talks Broke Down",
+   "source": "Smithsonian Magazine",
    "tier": "Editorial",
    "group": "policy",
-   "date": "2026-11-25",
-   "link": "https://www.theguardian.com/environment/2026/nov/25/coastal-areas-england-at-risk-erosion-11m-funding-drones-ea",
-   "snippet": "",
-   "score": 6,
-   "source_id": "guardianenv",
-   "added": "2026-11-25"
-  },
-  {
-   "title": "Cop31 draft text is attempt to ‘draw out parties’ to find agreement, president of talks says",
-   "source": "Guardian Environment",
-   "tier": "Editorial",
-   "group": "policy",
-   "date": "2026-11-16",
-   "link": "https://www.theguardian.com/environment/2026/nov/16/cop31-draft-text-draw-out-parties-find-agreement-president-talks-says",
+   "date": "2026-11-24",
+   "link": "https://www.smithsonianmag.com/science-nature/the-six-biggest-takeaways-from-cop31-which-ended-without-an-agreement-after-talks-broke-down-180989933/",
    "snippet": "",
    "score": 8,
-   "source_id": "guardianenv",
-   "added": "2026-11-17"
+   "source_id": "smithsonian",
+   "added": "2026-11-25"
   }
  ]
 }
