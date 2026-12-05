@@ -1,7 +1,19 @@
 {
- "generated_at": "2026-12-03T06:42:44+00:00",
- "count": 7,
+ "generated_at": "2026-12-05T05:22:10+00:00",
+ "count": 11,
  "items": [
+  {
+   "title": "NIH plans sweeping preprint mandate that could transform academic publishing",
+   "source": "Nature (news)",
+   "tier": "Primary",
+   "group": "arch",
+   "date": "2026-12-03",
+   "link": "https://www.nature.com/articles/d41586-026-03969-1",
+   "snippet": "",
+   "score": 7,
+   "source_id": "nature",
+   "added": "2026-12-05"
+  },
   {
    "title": "Preprints are surging: how will science deal with the deluge?",
    "source": "Nature (news)",
@@ -27,16 +39,40 @@
    "added": "2026-12-03"
   },
   {
-   "title": "Archaeologists cast deep net with global look at tuna fishing through time",
+   "title": "Rare 2,500-year-old iron bars from Germany help trace Celtic Europe's most widespread ingots",
    "source": "Phys.org (archaeology & fossils)",
    "tier": "Specialist",
    "group": "arch",
-   "date": "2026-11-30",
-   "link": "https://phys.org/news/2026-11-archaeologists-deep-net-global-tuna.html",
+   "date": "2026-11-29",
+   "link": "https://phys.org/news/2026-11-rare-year-iron-bars-germany.html",
    "snippet": "",
    "score": 7,
    "source_id": "physorg_arch",
-   "added": "2026-12-01"
+   "added": "2026-12-05"
+  },
+  {
+   "title": "Controversial Permitting Reform Bill Becomes U.S. Law",
+   "source": "Yale Environment 360",
+   "tier": "Editorial",
+   "group": "policy",
+   "date": "2026-12-04",
+   "link": "https://e360.yale.edu/digest/permitting-reform-bill",
+   "snippet": "",
+   "score": 6,
+   "source_id": "e360",
+   "added": "2026-12-05"
+  },
+  {
+   "title": "Trump signs Baaja energy permitting bill into law despite environmental concerns",
+   "source": "Guardian Environment",
+   "tier": "Editorial",
+   "group": "policy",
+   "date": "2026-12-03",
+   "link": "https://www.theguardian.com/us-news/2026/dec/03/trump-signs-baaja-law",
+   "snippet": "",
+   "score": 6,
+   "source_id": "guardianenv",
+   "added": "2026-12-05"
   },
   {
    "title": "New plastics treaty document ‘reads like a wishlist for US and Saudis’, say critics",
@@ -49,6 +85,30 @@
    "score": 6,
    "source_id": "guardianenv",
    "added": "2026-12-03"
+  },
+  {
+   "title": "Renewables will soon make more power than we need. Here are at least 4 ways to use it.",
+   "source": "Anthropocene Magazine",
+   "tier": "Editorial",
+   "group": "alt",
+   "date": "2026-12-01",
+   "link": "https://www.anthropocenemagazine.org/2026/12/renewables-will-soon-make-more-power-than-we-need-here-are-at-least-4-ways-to-use-it/?utm_source=rss&utm_medium=rss&utm_campaign=as-renewable-electricity-grows-so-does-a-surprising-challenge-too-much-power",
+   "snippet": "",
+   "score": 6,
+   "source_id": "anthropocene",
+   "added": "2026-12-05"
+  },
+  {
+   "title": "The Six Biggest Takeaways From COP31, Which Ended Without an Agreement After Talks Broke Down",
+   "source": "Smithsonian Magazine",
+   "tier": "Editorial",
+   "group": "policy",
+   "date": "2026-11-24",
+   "link": "https://www.smithsonianmag.com/science-nature/the-six-biggest-takeaways-from-cop31-which-ended-without-an-agreement-after-talks-broke-down-180989933/",
+   "snippet": "",
+   "score": 8,
+   "source_id": "smithsonian",
+   "added": "2026-11-25"
   },
   {
    "title": "Suit alleges Louisiana land deal between SpaceX and ExxonMobil violates open meetings law",
@@ -73,18 +133,6 @@
    "score": 7,
    "source_id": "mongabay",
    "added": "2026-11-27"
-  },
-  {
-   "title": "The Six Biggest Takeaways From COP31, Which Ended Without an Agreement After Talks Broke Down",
-   "source": "Smithsonian Magazine",
-   "tier": "Editorial",
-   "group": "policy",
-   "date": "2026-11-24",
-   "link": "https://www.smithsonianmag.com/science-nature/the-six-biggest-takeaways-from-cop31-which-ended-without-an-agreement-after-talks-broke-down-180989933/",
-   "snippet": "",
-   "score": 8,
-   "source_id": "smithsonian",
-   "added": "2026-11-25"
   }
  ]
 }

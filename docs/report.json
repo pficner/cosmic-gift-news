@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03T06:42:44+00:00",
+ "generated_at": "2026-12-05T05:22:10+00:00",
  "sources": {
   "mongabay": {
    "status": "ok",
@@ -70,31 +70,31 @@
    "items": 10
   },
   "anthropocene": {
-   "status": "failed",
-   "reason": "ParseError: not well-formed (invalid token): line 1, column 119"
+   "status": "ok",
+   "items": 30
   }
  },
  "dropped": {
-  "no_topic_match": 312,
-  "alarm": 13,
-  "conflict": 30,
-  "fringe": 10,
-  "explainer_not_news": 5,
-  "no_solution_signal": 40,
-  "marketing": 11,
+  "no_topic_match": 326,
+  "alarm": 14,
+  "no_solution_signal": 47,
+  "conflict": 31,
+  "explainer_not_news": 7,
+  "marketing": 10,
   "research_paper_not_news": 1,
-  "off_topic_or_product": 1,
+  "superlative": 2,
+  "repeated": 16,
+  "fringe": 10,
   "not_an_article": 1,
-  "repeated": 13,
   "hemp_out_of_scope": 2,
-  "near_duplicate": 1,
-  "carried_over_candidates": 5,
-  "below_threshold": 63
+  "near_duplicate": 2,
+  "carried_over_candidates": 7,
+  "below_threshold": 62
  },
  "note": "Selection is heuristic: it reads only title, summary, date and source.",
  "chosen": [
   {
-   "title": "Preprints are surging: how will science deal with the deluge?",
+   "title": "NIH plans sweeping preprint mandate that could transform academic publishing",
    "source_id": "nature",
    "group": "arch",
    "score": 7,
@@ -108,25 +108,63 @@
    "confirmed_by": []
   },
   {
+   "title": "Preprints are surging: how will science deal with the deluge?",
+   "source_id": "nature",
+   "group": "arch",
+   "score": 7,
+   "parts": {},
+   "confirmed_by": []
+  },
+  {
    "title": "The dynamic genomic prehistory of glacial western Europe",
    "source_id": "nature",
+   "group": "arch",
+   "score": 7,
+   "parts": {},
+   "confirmed_by": []
+  },
+  {
+   "title": "Rare 2,500-year-old iron bars from Germany help trace Celtic Europe's most widespread ingots",
+   "source_id": "physorg_arch",
    "group": "arch",
    "score": 7,
    "parts": {
     "evidence": 0,
     "scale": 2,
+    "recency": 1,
+    "confirmation": 2,
+    "concreteness": 2
+   },
+   "confirmed_by": [
+    "Archaeology Magazine (AIA)"
+   ]
+  },
+  {
+   "title": "Controversial Permitting Reform Bill Becomes U.S. Law",
+   "source_id": "e360",
+   "group": "policy",
+   "score": 6,
+   "parts": {
+    "evidence": 2,
+    "scale": 0,
     "recency": 2,
-    "confirmation": 1,
+    "confirmation": 0,
     "concreteness": 2
    },
    "confirmed_by": []
   },
   {
-   "title": "Archaeologists cast deep net with global look at tuna fishing through time",
-   "source_id": "physorg_arch",
-   "group": "arch",
-   "score": 7,
-   "parts": {},
+   "title": "Trump signs Baaja energy permitting bill into law despite environmental concerns",
+   "source_id": "guardianenv",
+   "group": "policy",
+   "score": 6,
+   "parts": {
+    "evidence": 2,
+    "scale": 0,
+    "recency": 2,
+    "confirmation": 0,
+    "concreteness": 2
+   },
    "confirmed_by": []
   },
   {
@@ -134,29 +172,21 @@
    "source_id": "guardianenv",
    "group": "policy",
    "score": 6,
+   "parts": {},
+   "confirmed_by": []
+  },
+  {
+   "title": "Renewables will soon make more power than we need. Here are at least 4 ways to use it.",
+   "source_id": "anthropocene",
+   "group": "alt",
+   "score": 6,
    "parts": {
-    "evidence": 1,
-    "scale": 2,
+    "evidence": 2,
+    "scale": 0,
     "recency": 2,
     "confirmation": 0,
-    "concreteness": 1
+    "concreteness": 2
    },
-   "confirmed_by": []
-  },
-  {
-   "title": "Suit alleges Louisiana land deal between SpaceX and ExxonMobil violates open meetings law",
-   "source_id": "guardianenv",
-   "group": "policy",
-   "score": 6,
-   "parts": {},
-   "confirmed_by": []
-  },
-  {
-   "title": "Cargill publicly backs EU deforestation law while lobbying to weaken it, probe finds",
-   "source_id": "mongabay",
-   "group": "policy",
-   "score": 6,
-   "parts": {},
    "confirmed_by": []
   },
   {
@@ -166,12 +196,28 @@
    "score": 6,
    "parts": {},
    "confirmed_by": []
+  },
+  {
+   "title": "Suit alleges Louisiana land deal between SpaceX and ExxonMobil violates open meetings law",
+   "source_id": "guardianenv",
+   "group": "policy",
+   "score": 5,
+   "parts": {},
+   "confirmed_by": []
+  },
+  {
+   "title": "Cargill publicly backs EU deforestation law while lobbying to weaken it, probe finds",
+   "source_id": "mongabay",
+   "group": "policy",
+   "score": 5,
+   "parts": {},
+   "confirmed_by": []
   }
  ],
  "counts": {
-  "candidates": 505,
-  "after_filters": 66,
-  "eligible": 7,
-  "chosen": 7
+  "candidates": 535,
+  "after_filters": 68,
+  "eligible": 11,
+  "chosen": 11
  }
 }
