@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T05:35:43+00:00",
+ "generated_at": "2026-12-09T17:59:19+00:00",
  "sources": {
   "mongabay": {
    "status": "ok",
@@ -47,7 +47,7 @@
   },
   "bbcsci": {
    "status": "ok",
-   "items": 42
+   "items": 40
   },
   "guardianenv": {
    "status": "ok",
@@ -75,44 +75,141 @@
   }
  },
  "dropped": {
+  "conflict": 35,
+  "no_topic_match": 300,
+  "alarm": 16,
+  "marketing": 9,
+  "hemp_out_of_scope": 3,
   "no_solution_signal": 50,
-  "no_topic_match": 318,
-  "alarm": 17,
-  "conflict": 33,
-  "explainer_not_news": 7,
-  "repeated": 20,
-  "marketing": 10,
-  "superlative": 3,
-  "research_paper_not_news": 1,
-  "fringe": 10,
-  "not_an_article": 1,
-  "hemp_out_of_scope": 2,
-  "carried_over_candidates": 11,
-  "below_threshold": 66
+  "explainer_not_news": 14,
+  "repeated": 15,
+  "superlative": 2,
+  "research_paper_not_news": 7,
+  "off_topic_or_product": 1,
+  "fringe": 8,
+  "near_duplicate": 2,
+  "carried_over_candidates": 8,
+  "below_threshold": 65
  },
  "note": "Selection is heuristic: it reads only title, summary, date and source.",
  "chosen": [
   {
-   "title": "NIH plans sweeping preprint mandate that could transform academic publishing",
+   "title": "Ancient DNA traces the origins of European dog breeds",
+   "source_id": "nature",
+   "group": "arch",
+   "score": 9,
+   "parts": {
+    "evidence": 2,
+    "scale": 2,
+    "recency": 2,
+    "confirmation": 1,
+    "concreteness": 2
+   },
+   "confirmed_by": []
+  },
+  {
+   "title": "Lineages leading to European dog breeds diverged by the high Middle Ages",
+   "source_id": "nature",
+   "group": "arch",
+   "score": 9,
+   "parts": {
+    "evidence": 2,
+    "scale": 2,
+    "recency": 2,
+    "confirmation": 1,
+    "concreteness": 2
+   },
+   "confirmed_by": []
+  },
+  {
+   "title": "Jaguar trade goes underground as law enforcement strengthens in Latin America",
+   "source_id": "mongabay",
+   "group": "policy",
+   "score": 8,
+   "parts": {
+    "evidence": 2,
+    "scale": 2,
+    "recency": 2,
+    "confirmation": 0,
+    "concreteness": 2
+   },
+   "confirmed_by": []
+  },
+  {
+   "title": "Cut marks and a smashed skull reveal evidence of ancient elephant butchery",
    "source_id": "nature",
    "group": "arch",
    "score": 7,
-   "parts": {},
+   "parts": {
+    "evidence": 0,
+    "scale": 2,
+    "recency": 2,
+    "confirmation": 1,
+    "concreteness": 2
+   },
+   "confirmed_by": []
+  },
+  {
+   "title": "World's oldest known incense burned nearly 7,000 years ago",
+   "source_id": "physorg_arch",
+   "group": "arch",
+   "score": 7,
+   "parts": {
+    "evidence": 2,
+    "scale": 1,
+    "recency": 2,
+    "confirmation": 0,
+    "concreteness": 2
+   },
+   "confirmed_by": []
+  },
+  {
+   "title": "The Baaja law is a preview of Democratic betrayals | Judith Levine",
+   "source_id": "guardianenv",
+   "group": "policy",
+   "score": 6,
+   "parts": {
+    "evidence": 2,
+    "scale": 0,
+    "recency": 2,
+    "confirmation": 0,
+    "concreteness": 2
+   },
+   "confirmed_by": []
+  },
+  {
+   "title": "New Zealand’s ‘vague’ plan to cut emissions is unlawful, high court rules",
+   "source_id": "guardianenv",
+   "group": "alt",
+   "score": 5,
+   "parts": {
+    "evidence": 2,
+    "scale": 0,
+    "recency": 2,
+    "confirmation": 0,
+    "concreteness": 1
+   },
+   "confirmed_by": []
+  },
+  {
+   "title": "A CSIRO report is being used to claim renewable energy will increase power bills. What does it really say? | Temperature Check",
+   "source_id": "guardianenv",
+   "group": "alt",
+   "score": 5,
+   "parts": {
+    "evidence": 2,
+    "scale": 0,
+    "recency": 2,
+    "confirmation": 0,
+    "concreteness": 1
+   },
    "confirmed_by": []
   },
   {
    "title": "Controversial Permitting Reform Bill Becomes U.S. Law",
    "source_id": "e360",
    "group": "policy",
-   "score": 6,
-   "parts": {},
-   "confirmed_by": []
-  },
-  {
-   "title": "Trump signs Baaja energy permitting bill into law despite environmental concerns",
-   "source_id": "guardianenv",
-   "group": "policy",
-   "score": 6,
+   "score": 5,
    "parts": {},
    "confirmed_by": []
   },
@@ -120,30 +217,6 @@
    "title": "Renewables will soon make more power than we need. Here are at least 4 ways to use it.",
    "source_id": "anthropocene",
    "group": "alt",
-   "score": 6,
-   "parts": {},
-   "confirmed_by": []
-  },
-  {
-   "title": "New plastics treaty document ‘reads like a wishlist for US and Saudis’, say critics",
-   "source_id": "guardianenv",
-   "group": "policy",
-   "score": 5,
-   "parts": {},
-   "confirmed_by": []
-  },
-  {
-   "title": "Suit alleges Louisiana land deal between SpaceX and ExxonMobil violates open meetings law",
-   "source_id": "guardianenv",
-   "group": "policy",
-   "score": 5,
-   "parts": {},
-   "confirmed_by": []
-  },
-  {
-   "title": "Cargill publicly backs EU deforestation law while lobbying to weaken it, probe finds",
-   "source_id": "mongabay",
-   "group": "policy",
    "score": 5,
    "parts": {},
    "confirmed_by": []
@@ -158,9 +231,9 @@
   }
  ],
  "counts": {
-  "candidates": 535,
-  "after_filters": 63,
-  "eligible": 8,
-  "chosen": 8
+  "candidates": 533,
+  "after_filters": 73,
+  "eligible": 14,
+  "chosen": 11
  }
 }

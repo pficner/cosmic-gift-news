@@ -1,18 +1,102 @@
 {
- "generated_at": "2026-12-07T05:35:43+00:00",
- "count": 8,
+ "generated_at": "2026-12-09T17:59:19+00:00",
+ "count": 11,
  "items": [
   {
-   "title": "NIH plans sweeping preprint mandate that could transform academic publishing",
+   "title": "Ancient DNA traces the origins of European dog breeds",
    "source": "Nature (news)",
    "tier": "Primary",
    "group": "arch",
-   "date": "2026-12-03",
-   "link": "https://www.nature.com/articles/d41586-026-03969-1",
+   "date": "2026-12-09",
+   "link": "https://www.nature.com/articles/d41586-026-03619-6",
+   "snippet": "",
+   "score": 9,
+   "source_id": "nature",
+   "added": "2026-12-09"
+  },
+  {
+   "title": "Lineages leading to European dog breeds diverged by the high Middle Ages",
+   "source": "Nature (news)",
+   "tier": "Primary",
+   "group": "arch",
+   "date": "2026-12-09",
+   "link": "https://www.nature.com/articles/s41586-026-11383-w",
+   "snippet": "",
+   "score": 9,
+   "source_id": "nature",
+   "added": "2026-12-09"
+  },
+  {
+   "title": "Jaguar trade goes underground as law enforcement strengthens in Latin America",
+   "source": "Mongabay",
+   "tier": "Editorial",
+   "group": "policy",
+   "date": "2026-12-08",
+   "link": "https://news.mongabay.com/2026/12/jaguar-trade-goes-underground-as-law-enforcement-strengthens-in-latin-america/",
+   "snippet": "",
+   "score": 8,
+   "source_id": "mongabay",
+   "added": "2026-12-09"
+  },
+  {
+   "title": "Cut marks and a smashed skull reveal evidence of ancient elephant butchery",
+   "source": "Nature (news)",
+   "tier": "Primary",
+   "group": "arch",
+   "date": "2026-12-09",
+   "link": "https://www.nature.com/articles/d41586-026-04029-4",
    "snippet": "",
    "score": 7,
    "source_id": "nature",
-   "added": "2026-12-05"
+   "added": "2026-12-09"
+  },
+  {
+   "title": "World's oldest known incense burned nearly 7,000 years ago",
+   "source": "Phys.org (archaeology & fossils)",
+   "tier": "Specialist",
+   "group": "arch",
+   "date": "2026-12-07",
+   "link": "https://phys.org/news/2026-12-world-oldest-incense-years.html",
+   "snippet": "",
+   "score": 7,
+   "source_id": "physorg_arch",
+   "added": "2026-12-09"
+  },
+  {
+   "title": "The Baaja law is a preview of Democratic betrayals | Judith Levine",
+   "source": "Guardian Environment",
+   "tier": "Editorial",
+   "group": "policy",
+   "date": "2026-12-08",
+   "link": "https://www.theguardian.com/commentisfree/2026/dec/08/baaja-permitting-bill-democrats-betrayal",
+   "snippet": "",
+   "score": 6,
+   "source_id": "guardianenv",
+   "added": "2026-12-09"
+  },
+  {
+   "title": "New Zealand’s ‘vague’ plan to cut emissions is unlawful, high court rules",
+   "source": "Guardian Environment",
+   "tier": "Editorial",
+   "group": "alt",
+   "date": "2026-12-09",
+   "link": "https://www.theguardian.com/world/2026/dec/09/new-zealand-net-zero-emissions-plan-unlawful-high-court-rules-climate-action-nz",
+   "snippet": "",
+   "score": 5,
+   "source_id": "guardianenv",
+   "added": "2026-12-09"
+  },
+  {
+   "title": "A CSIRO report is being used to claim renewable energy will increase power bills. What does it really say? | Temperature Check",
+   "source": "Guardian Environment",
+   "tier": "Editorial",
+   "group": "alt",
+   "date": "2026-12-08",
+   "link": "https://www.theguardian.com/australia-news/2026/dec/09/csiro-gencost-report-renewable-energy-power-bills-explained",
+   "snippet": "",
+   "score": 5,
+   "source_id": "guardianenv",
+   "added": "2026-12-09"
   },
   {
    "title": "Controversial Permitting Reform Bill Becomes U.S. Law",
@@ -27,18 +111,6 @@
    "added": "2026-12-05"
   },
   {
-   "title": "Trump signs Baaja energy permitting bill into law despite environmental concerns",
-   "source": "Guardian Environment",
-   "tier": "Editorial",
-   "group": "policy",
-   "date": "2026-12-03",
-   "link": "https://www.theguardian.com/us-news/2026/dec/03/trump-signs-baaja-law",
-   "snippet": "",
-   "score": 6,
-   "source_id": "guardianenv",
-   "added": "2026-12-05"
-  },
-  {
    "title": "Renewables will soon make more power than we need. Here are at least 4 ways to use it.",
    "source": "Anthropocene Magazine",
    "tier": "Editorial",
@@ -49,42 +121,6 @@
    "score": 6,
    "source_id": "anthropocene",
    "added": "2026-12-05"
-  },
-  {
-   "title": "New plastics treaty document ‘reads like a wishlist for US and Saudis’, say critics",
-   "source": "Guardian Environment",
-   "tier": "Editorial",
-   "group": "policy",
-   "date": "2026-12-02",
-   "link": "https://www.theguardian.com/environment/2026/dec/02/new-plastics-treaty-document-reads-like-a-wishlist-for-us-and-saudis-say-critics",
-   "snippet": "",
-   "score": 6,
-   "source_id": "guardianenv",
-   "added": "2026-12-03"
-  },
-  {
-   "title": "Suit alleges Louisiana land deal between SpaceX and ExxonMobil violates open meetings law",
-   "source": "Guardian Environment",
-   "tier": "Editorial",
-   "group": "policy",
-   "date": "2026-11-26",
-   "link": "https://www.theguardian.com/us-news/2026/nov/26/louisiana-spacex-exxonmobil-land-deal-lawsuit",
-   "snippet": "",
-   "score": 7,
-   "source_id": "guardianenv",
-   "added": "2026-11-27"
-  },
-  {
-   "title": "Cargill publicly backs EU deforestation law while lobbying to weaken it, probe finds",
-   "source": "Mongabay",
-   "tier": "Editorial",
-   "group": "policy",
-   "date": "2026-11-25",
-   "link": "https://news.mongabay.com/2026/11/cargill-publicly-backs-eu-deforestation-law-while-lobbying-to-weaken-it-probe-finds/",
-   "snippet": "",
-   "score": 7,
-   "source_id": "mongabay",
-   "added": "2026-11-27"
   },
   {
    "title": "The Six Biggest Takeaways From COP31, Which Ended Without an Agreement After Talks Broke Down",
