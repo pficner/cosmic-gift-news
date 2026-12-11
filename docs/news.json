@@ -1,7 +1,19 @@
 {
- "generated_at": "2026-12-09T17:59:19+00:00",
- "count": 11,
+ "generated_at": "2026-12-11T20:59:45+00:00",
+ "count": 14,
  "items": [
+  {
+   "title": "Caught red-handed! Neanderthals processed animal hides with red ocher at least 51,000 years ago",
+   "source": "Phys.org (archaeology & fossils)",
+   "tier": "Specialist",
+   "group": "arch",
+   "date": "2026-12-09",
+   "link": "https://phys.org/news/2026-12-caught-red-neanderthals-animal-ocher.html",
+   "snippet": "",
+   "score": 10,
+   "source_id": "physorg_arch",
+   "added": "2026-12-11"
+  },
   {
    "title": "Ancient DNA traces the origins of European dog breeds",
    "source": "Nature (news)",
@@ -27,6 +39,18 @@
    "added": "2026-12-09"
   },
   {
+   "title": "Butchered Elephant Carcass Dated to 2.6 Million Years Ago",
+   "source": "Archaeology Magazine (AIA)",
+   "tier": "Specialist",
+   "group": "arch",
+   "date": "2026-12-11",
+   "link": "https://archaeology.org/news/2026/12/11/butchered-elephant-carcass-dated-to-2-6-million-years-ago/",
+   "snippet": "",
+   "score": 8,
+   "source_id": "archaeology_mag",
+   "added": "2026-12-11"
+  },
+  {
    "title": "Jaguar trade goes underground as law enforcement strengthens in Latin America",
    "source": "Mongabay",
    "tier": "Editorial",
@@ -39,28 +63,16 @@
    "added": "2026-12-09"
   },
   {
-   "title": "Cut marks and a smashed skull reveal evidence of ancient elephant butchery",
-   "source": "Nature (news)",
-   "tier": "Primary",
-   "group": "arch",
-   "date": "2026-12-09",
-   "link": "https://www.nature.com/articles/d41586-026-04029-4",
-   "snippet": "",
-   "score": 7,
-   "source_id": "nature",
-   "added": "2026-12-09"
-  },
-  {
-   "title": "World's oldest known incense burned nearly 7,000 years ago",
-   "source": "Phys.org (archaeology & fossils)",
+   "title": "Genome Study Examines Roots of Europe’s Modern Dog Breeds",
+   "source": "Archaeology Magazine (AIA)",
    "tier": "Specialist",
    "group": "arch",
-   "date": "2026-12-07",
-   "link": "https://phys.org/news/2026-12-world-oldest-incense-years.html",
+   "date": "2026-12-11",
+   "link": "https://archaeology.org/news/2026/12/11/genome-study-examines-roots-of-europes-modern-dog-breeds/",
    "snippet": "",
    "score": 7,
-   "source_id": "physorg_arch",
-   "added": "2026-12-09"
+   "source_id": "archaeology_mag",
+   "added": "2026-12-11"
   },
   {
    "title": "The Baaja law is a preview of Democratic betrayals | Judith Levine",
@@ -75,24 +87,24 @@
    "added": "2026-12-09"
   },
   {
+   "title": "Trump administration suspends funding to California coastal commission amid SpaceX dispute",
+   "source": "Guardian Environment",
+   "tier": "Editorial",
+   "group": "policy",
+   "date": "2026-12-10",
+   "link": "https://www.theguardian.com/us-news/2026/dec/10/trump-california-coastal-commission-funding",
+   "snippet": "",
+   "score": 5,
+   "source_id": "guardianenv",
+   "added": "2026-12-11"
+  },
+  {
    "title": "New Zealand’s ‘vague’ plan to cut emissions is unlawful, high court rules",
    "source": "Guardian Environment",
    "tier": "Editorial",
    "group": "alt",
    "date": "2026-12-09",
    "link": "https://www.theguardian.com/world/2026/dec/09/new-zealand-net-zero-emissions-plan-unlawful-high-court-rules-climate-action-nz",
-   "snippet": "",
-   "score": 5,
-   "source_id": "guardianenv",
-   "added": "2026-12-09"
-  },
-  {
-   "title": "A CSIRO report is being used to claim renewable energy will increase power bills. What does it really say? | Temperature Check",
-   "source": "Guardian Environment",
-   "tier": "Editorial",
-   "group": "alt",
-   "date": "2026-12-08",
-   "link": "https://www.theguardian.com/australia-news/2026/dec/09/csiro-gencost-report-renewable-energy-power-bills-explained",
    "snippet": "",
    "score": 5,
    "source_id": "guardianenv",
@@ -123,16 +135,40 @@
    "added": "2026-12-05"
   },
   {
-   "title": "The Six Biggest Takeaways From COP31, Which Ended Without an Agreement After Talks Broke Down",
-   "source": "Smithsonian Magazine",
-   "tier": "Editorial",
-   "group": "policy",
-   "date": "2026-11-24",
-   "link": "https://www.smithsonianmag.com/science-nature/the-six-biggest-takeaways-from-cop31-which-ended-without-an-agreement-after-talks-broke-down-180989933/",
+   "title": "Once mistaken for fungi, buried loaves reveal Indigenous breadmaking in the Amazon rainforest",
+   "source": "Phys.org (archaeology & fossils)",
+   "tier": "Specialist",
+   "group": "arch",
+   "date": "2026-12-11",
+   "link": "https://phys.org/news/2026-12-mistaken-fungi-loaves-reveal-indigenous.html",
    "snippet": "",
-   "score": 8,
-   "source_id": "smithsonian",
-   "added": "2026-11-25"
+   "score": 7,
+   "source_id": "physorg_arch",
+   "added": "2026-12-11"
+  },
+  {
+   "title": "Perfume recreated by researchers using ancient techniques enters the world's largest fragrance archive",
+   "source": "Phys.org (archaeology & fossils)",
+   "tier": "Specialist",
+   "group": "arch",
+   "date": "2026-12-10",
+   "link": "https://phys.org/news/2026-12-perfume-recreated-ancient-techniques-world.html",
+   "snippet": "",
+   "score": 7,
+   "source_id": "physorg_arch",
+   "added": "2026-12-11"
+  },
+  {
+   "title": "Cut marks and a smashed skull reveal evidence of ancient elephant butchery",
+   "source": "Nature (news)",
+   "tier": "Primary",
+   "group": "arch",
+   "date": "2026-12-09",
+   "link": "https://www.nature.com/articles/d41586-026-04029-4",
+   "snippet": "",
+   "score": 7,
+   "source_id": "nature",
+   "added": "2026-12-09"
   }
  ]
 }

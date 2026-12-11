@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T17:59:19+00:00",
+ "generated_at": "2026-12-11T20:59:45+00:00",
  "sources": {
   "mongabay": {
    "status": "ok",
@@ -47,7 +47,7 @@
   },
   "bbcsci": {
    "status": "ok",
-   "items": 40
+   "items": 42
   },
   "guardianenv": {
    "status": "ok",
@@ -75,36 +75,46 @@
   }
  },
  "dropped": {
-  "conflict": 35,
-  "no_topic_match": 300,
+  "no_topic_match": 317,
   "alarm": 16,
-  "marketing": 9,
-  "hemp_out_of_scope": 3,
-  "no_solution_signal": 50,
-  "explainer_not_news": 14,
-  "repeated": 15,
-  "superlative": 2,
+  "no_solution_signal": 45,
+  "marketing": 10,
+  "conflict": 32,
+  "explainer_not_news": 17,
+  "repeated": 18,
+  "superlative": 3,
   "research_paper_not_news": 7,
   "off_topic_or_product": 1,
   "fringe": 8,
-  "near_duplicate": 2,
-  "carried_over_candidates": 8,
-  "below_threshold": 65
+  "hemp_out_of_scope": 2,
+  "near_duplicate": 1,
+  "carried_over_candidates": 10,
+  "below_threshold": 51
  },
  "note": "Selection is heuristic: it reads only title, summary, date and source.",
  "chosen": [
+  {
+   "title": "Caught red-handed! Neanderthals processed animal hides with red ocher at least 51,000 years ago",
+   "source_id": "physorg_arch",
+   "group": "arch",
+   "score": 10,
+   "parts": {
+    "evidence": 2,
+    "scale": 2,
+    "recency": 2,
+    "confirmation": 2,
+    "concreteness": 2
+   },
+   "confirmed_by": [
+    "Archaeology Magazine (AIA)"
+   ]
+  },
   {
    "title": "Ancient DNA traces the origins of European dog breeds",
    "source_id": "nature",
    "group": "arch",
    "score": 9,
-   "parts": {
-    "evidence": 2,
-    "scale": 2,
-    "recency": 2,
-    "confirmation": 1,
-    "concreteness": 2
-   },
+   "parts": {},
    "confirmed_by": []
   },
   {
@@ -112,19 +122,13 @@
    "source_id": "nature",
    "group": "arch",
    "score": 9,
-   "parts": {
-    "evidence": 2,
-    "scale": 2,
-    "recency": 2,
-    "confirmation": 1,
-    "concreteness": 2
-   },
+   "parts": {},
    "confirmed_by": []
   },
   {
-   "title": "Jaguar trade goes underground as law enforcement strengthens in Latin America",
-   "source_id": "mongabay",
-   "group": "policy",
+   "title": "Butchered Elephant Carcass Dated to 2.6 Million Years Ago",
+   "source_id": "archaeology_mag",
+   "group": "arch",
    "score": 8,
    "parts": {
     "evidence": 2,
@@ -136,30 +140,24 @@
    "confirmed_by": []
   },
   {
-   "title": "Cut marks and a smashed skull reveal evidence of ancient elephant butchery",
-   "source_id": "nature",
-   "group": "arch",
-   "score": 7,
-   "parts": {
-    "evidence": 0,
-    "scale": 2,
-    "recency": 2,
-    "confirmation": 1,
-    "concreteness": 2
-   },
+   "title": "Jaguar trade goes underground as law enforcement strengthens in Latin America",
+   "source_id": "mongabay",
+   "group": "policy",
+   "score": 8,
+   "parts": {},
    "confirmed_by": []
   },
   {
-   "title": "World's oldest known incense burned nearly 7,000 years ago",
-   "source_id": "physorg_arch",
+   "title": "Genome Study Examines Roots of Europe’s Modern Dog Breeds",
+   "source_id": "archaeology_mag",
    "group": "arch",
    "score": 7,
    "parts": {
     "evidence": 2,
-    "scale": 1,
+    "scale": 2,
     "recency": 2,
     "confirmation": 0,
-    "concreteness": 2
+    "concreteness": 1
    },
    "confirmed_by": []
   },
@@ -168,9 +166,17 @@
    "source_id": "guardianenv",
    "group": "policy",
    "score": 6,
+   "parts": {},
+   "confirmed_by": []
+  },
+  {
+   "title": "Trump administration suspends funding to California coastal commission amid SpaceX dispute",
+   "source_id": "guardianenv",
+   "group": "policy",
+   "score": 5,
    "parts": {
-    "evidence": 2,
-    "scale": 0,
+    "evidence": 0,
+    "scale": 1,
     "recency": 2,
     "confirmation": 0,
     "concreteness": 2
@@ -182,27 +188,7 @@
    "source_id": "guardianenv",
    "group": "alt",
    "score": 5,
-   "parts": {
-    "evidence": 2,
-    "scale": 0,
-    "recency": 2,
-    "confirmation": 0,
-    "concreteness": 1
-   },
-   "confirmed_by": []
-  },
-  {
-   "title": "A CSIRO report is being used to claim renewable energy will increase power bills. What does it really say? | Temperature Check",
-   "source_id": "guardianenv",
-   "group": "alt",
-   "score": 5,
-   "parts": {
-    "evidence": 2,
-    "scale": 0,
-    "recency": 2,
-    "confirmation": 0,
-    "concreteness": 1
-   },
+   "parts": {},
    "confirmed_by": []
   },
   {
@@ -222,18 +208,46 @@
    "confirmed_by": []
   },
   {
-   "title": "The Six Biggest Takeaways From COP31, Which Ended Without an Agreement After Talks Broke Down",
-   "source_id": "smithsonian",
-   "group": "policy",
-   "score": 5,
+   "title": "Once mistaken for fungi, buried loaves reveal Indigenous breadmaking in the Amazon rainforest",
+   "source_id": "physorg_arch",
+   "group": "arch",
+   "score": 7,
+   "parts": {
+    "evidence": 2,
+    "scale": 2,
+    "recency": 2,
+    "confirmation": 0,
+    "concreteness": 1
+   },
+   "confirmed_by": []
+  },
+  {
+   "title": "Perfume recreated by researchers using ancient techniques enters the world's largest fragrance archive",
+   "source_id": "physorg_arch",
+   "group": "arch",
+   "score": 7,
+   "parts": {
+    "evidence": 2,
+    "scale": 2,
+    "recency": 2,
+    "confirmation": 0,
+    "concreteness": 1
+   },
+   "confirmed_by": []
+  },
+  {
+   "title": "Cut marks and a smashed skull reveal evidence of ancient elephant butchery",
+   "source_id": "nature",
+   "group": "arch",
+   "score": 7,
    "parts": {},
    "confirmed_by": []
   }
  ],
  "counts": {
-  "candidates": 533,
-  "after_filters": 73,
-  "eligible": 14,
-  "chosen": 11
+  "candidates": 535,
+  "after_filters": 59,
+  "eligible": 17,
+  "chosen": 14
  }
 }
