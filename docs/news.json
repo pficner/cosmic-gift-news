@@ -1,19 +1,7 @@
 {
- "generated_at": "2026-12-11T20:59:45+00:00",
- "count": 14,
+ "generated_at": "2026-12-13T19:12:07+00:00",
+ "count": 9,
  "items": [
-  {
-   "title": "Caught red-handed! Neanderthals processed animal hides with red ocher at least 51,000 years ago",
-   "source": "Phys.org (archaeology & fossils)",
-   "tier": "Specialist",
-   "group": "arch",
-   "date": "2026-12-09",
-   "link": "https://phys.org/news/2026-12-caught-red-neanderthals-animal-ocher.html",
-   "snippet": "",
-   "score": 10,
-   "source_id": "physorg_arch",
-   "added": "2026-12-11"
-  },
   {
    "title": "Ancient DNA traces the origins of European dog breeds",
    "source": "Nature (news)",
@@ -39,30 +27,6 @@
    "added": "2026-12-09"
   },
   {
-   "title": "Butchered Elephant Carcass Dated to 2.6 Million Years Ago",
-   "source": "Archaeology Magazine (AIA)",
-   "tier": "Specialist",
-   "group": "arch",
-   "date": "2026-12-11",
-   "link": "https://archaeology.org/news/2026/12/11/butchered-elephant-carcass-dated-to-2-6-million-years-ago/",
-   "snippet": "",
-   "score": 8,
-   "source_id": "archaeology_mag",
-   "added": "2026-12-11"
-  },
-  {
-   "title": "Jaguar trade goes underground as law enforcement strengthens in Latin America",
-   "source": "Mongabay",
-   "tier": "Editorial",
-   "group": "policy",
-   "date": "2026-12-08",
-   "link": "https://news.mongabay.com/2026/12/jaguar-trade-goes-underground-as-law-enforcement-strengthens-in-latin-america/",
-   "snippet": "",
-   "score": 8,
-   "source_id": "mongabay",
-   "added": "2026-12-09"
-  },
-  {
    "title": "Genome Study Examines Roots of Europe’s Modern Dog Breeds",
    "source": "Archaeology Magazine (AIA)",
    "tier": "Specialist",
@@ -75,15 +39,39 @@
    "added": "2026-12-11"
   },
   {
-   "title": "The Baaja law is a preview of Democratic betrayals | Judith Levine",
-   "source": "Guardian Environment",
+   "title": "Once mistaken for fungi, buried loaves reveal Indigenous breadmaking in the Amazon rainforest",
+   "source": "Phys.org (archaeology & fossils)",
+   "tier": "Specialist",
+   "group": "arch",
+   "date": "2026-12-11",
+   "link": "https://phys.org/news/2026-12-mistaken-fungi-loaves-reveal-indigenous.html",
+   "snippet": "",
+   "score": 7,
+   "source_id": "physorg_arch",
+   "added": "2026-12-11"
+  },
+  {
+   "title": "More than 50 meters of Phoenician wall and two new defensive towers uncovered at La Fonteta in Spain",
+   "source": "Phys.org (archaeology & fossils)",
+   "tier": "Specialist",
+   "group": "arch",
+   "date": "2026-12-10",
+   "link": "https://phys.org/news/2026-12-meters-phoenician-wall-defensive-towers.html",
+   "snippet": "",
+   "score": 7,
+   "source_id": "physorg_arch",
+   "added": "2026-12-13"
+  },
+  {
+   "title": "Jaguar trade goes underground as law enforcement strengthens in Latin America",
+   "source": "Mongabay",
    "tier": "Editorial",
    "group": "policy",
    "date": "2026-12-08",
-   "link": "https://www.theguardian.com/commentisfree/2026/dec/08/baaja-permitting-bill-democrats-betrayal",
+   "link": "https://news.mongabay.com/2026/12/jaguar-trade-goes-underground-as-law-enforcement-strengthens-in-latin-america/",
    "snippet": "",
-   "score": 6,
-   "source_id": "guardianenv",
+   "score": 8,
+   "source_id": "mongabay",
    "added": "2026-12-09"
   },
   {
@@ -99,52 +87,16 @@
    "added": "2026-12-11"
   },
   {
-   "title": "New Zealand’s ‘vague’ plan to cut emissions is unlawful, high court rules",
+   "title": "The Baaja law is a preview of Democratic betrayals | Judith Levine",
    "source": "Guardian Environment",
    "tier": "Editorial",
-   "group": "alt",
-   "date": "2026-12-09",
-   "link": "https://www.theguardian.com/world/2026/dec/09/new-zealand-net-zero-emissions-plan-unlawful-high-court-rules-climate-action-nz",
+   "group": "policy",
+   "date": "2026-12-08",
+   "link": "https://www.theguardian.com/commentisfree/2026/dec/08/baaja-permitting-bill-democrats-betrayal",
    "snippet": "",
-   "score": 5,
+   "score": 6,
    "source_id": "guardianenv",
    "added": "2026-12-09"
-  },
-  {
-   "title": "Controversial Permitting Reform Bill Becomes U.S. Law",
-   "source": "Yale Environment 360",
-   "tier": "Editorial",
-   "group": "policy",
-   "date": "2026-12-04",
-   "link": "https://e360.yale.edu/digest/permitting-reform-bill",
-   "snippet": "",
-   "score": 6,
-   "source_id": "e360",
-   "added": "2026-12-05"
-  },
-  {
-   "title": "Renewables will soon make more power than we need. Here are at least 4 ways to use it.",
-   "source": "Anthropocene Magazine",
-   "tier": "Editorial",
-   "group": "alt",
-   "date": "2026-12-01",
-   "link": "https://www.anthropocenemagazine.org/2026/12/renewables-will-soon-make-more-power-than-we-need-here-are-at-least-4-ways-to-use-it/?utm_source=rss&utm_medium=rss&utm_campaign=as-renewable-electricity-grows-so-does-a-surprising-challenge-too-much-power",
-   "snippet": "",
-   "score": 6,
-   "source_id": "anthropocene",
-   "added": "2026-12-05"
-  },
-  {
-   "title": "Once mistaken for fungi, buried loaves reveal Indigenous breadmaking in the Amazon rainforest",
-   "source": "Phys.org (archaeology & fossils)",
-   "tier": "Specialist",
-   "group": "arch",
-   "date": "2026-12-11",
-   "link": "https://phys.org/news/2026-12-mistaken-fungi-loaves-reveal-indigenous.html",
-   "snippet": "",
-   "score": 7,
-   "source_id": "physorg_arch",
-   "added": "2026-12-11"
   },
   {
    "title": "Perfume recreated by researchers using ancient techniques enters the world's largest fragrance archive",
@@ -157,18 +109,6 @@
    "score": 7,
    "source_id": "physorg_arch",
    "added": "2026-12-11"
-  },
-  {
-   "title": "Cut marks and a smashed skull reveal evidence of ancient elephant butchery",
-   "source": "Nature (news)",
-   "tier": "Primary",
-   "group": "arch",
-   "date": "2026-12-09",
-   "link": "https://www.nature.com/articles/d41586-026-04029-4",
-   "snippet": "",
-   "score": 7,
-   "source_id": "nature",
-   "added": "2026-12-09"
   }
  ]
 }

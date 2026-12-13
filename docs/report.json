@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T20:59:45+00:00",
+ "generated_at": "2026-12-13T19:12:07+00:00",
  "sources": {
   "mongabay": {
    "status": "ok",
@@ -75,45 +75,27 @@
   }
  },
  "dropped": {
-  "no_topic_match": 317,
-  "alarm": 16,
+  "no_topic_match": 318,
+  "alarm": 17,
   "no_solution_signal": 45,
-  "marketing": 10,
-  "conflict": 32,
-  "explainer_not_news": 17,
-  "repeated": 18,
+  "marketing": 9,
+  "conflict": 33,
+  "explainer_not_news": 16,
+  "repeated": 23,
   "superlative": 3,
   "research_paper_not_news": 7,
-  "off_topic_or_product": 1,
   "fringe": 8,
   "hemp_out_of_scope": 2,
-  "near_duplicate": 1,
-  "carried_over_candidates": 10,
-  "below_threshold": 51
+  "carried_over_candidates": 14,
+  "below_threshold": 59
  },
  "note": "Selection is heuristic: it reads only title, summary, date and source.",
  "chosen": [
   {
-   "title": "Caught red-handed! Neanderthals processed animal hides with red ocher at least 51,000 years ago",
-   "source_id": "physorg_arch",
-   "group": "arch",
-   "score": 10,
-   "parts": {
-    "evidence": 2,
-    "scale": 2,
-    "recency": 2,
-    "confirmation": 2,
-    "concreteness": 2
-   },
-   "confirmed_by": [
-    "Archaeology Magazine (AIA)"
-   ]
-  },
-  {
    "title": "Ancient DNA traces the origins of European dog breeds",
    "source_id": "nature",
    "group": "arch",
-   "score": 9,
+   "score": 8,
    "parts": {},
    "confirmed_by": []
   },
@@ -121,18 +103,34 @@
    "title": "Lineages leading to European dog breeds diverged by the high Middle Ages",
    "source_id": "nature",
    "group": "arch",
-   "score": 9,
+   "score": 8,
    "parts": {},
    "confirmed_by": []
   },
   {
-   "title": "Butchered Elephant Carcass Dated to 2.6 Million Years Ago",
+   "title": "Genome Study Examines Roots of Europe’s Modern Dog Breeds",
    "source_id": "archaeology_mag",
    "group": "arch",
-   "score": 8,
+   "score": 7,
+   "parts": {},
+   "confirmed_by": []
+  },
+  {
+   "title": "Once mistaken for fungi, buried loaves reveal Indigenous breadmaking in the Amazon rainforest",
+   "source_id": "physorg_arch",
+   "group": "arch",
+   "score": 7,
+   "parts": {},
+   "confirmed_by": []
+  },
+  {
+   "title": "More than 50 meters of Phoenician wall and two new defensive towers uncovered at La Fonteta in Spain",
+   "source_id": "physorg_arch",
+   "group": "arch",
+   "score": 7,
    "parts": {
     "evidence": 2,
-    "scale": 2,
+    "scale": 1,
     "recency": 2,
     "confirmation": 0,
     "concreteness": 2
@@ -143,29 +141,7 @@
    "title": "Jaguar trade goes underground as law enforcement strengthens in Latin America",
    "source_id": "mongabay",
    "group": "policy",
-   "score": 8,
-   "parts": {},
-   "confirmed_by": []
-  },
-  {
-   "title": "Genome Study Examines Roots of Europe’s Modern Dog Breeds",
-   "source_id": "archaeology_mag",
-   "group": "arch",
    "score": 7,
-   "parts": {
-    "evidence": 2,
-    "scale": 2,
-    "recency": 2,
-    "confirmation": 0,
-    "concreteness": 1
-   },
-   "confirmed_by": []
-  },
-  {
-   "title": "The Baaja law is a preview of Democratic betrayals | Judith Levine",
-   "source_id": "guardianenv",
-   "group": "policy",
-   "score": 6,
    "parts": {},
    "confirmed_by": []
   },
@@ -174,70 +150,20 @@
    "source_id": "guardianenv",
    "group": "policy",
    "score": 5,
-   "parts": {
-    "evidence": 0,
-    "scale": 1,
-    "recency": 2,
-    "confirmation": 0,
-    "concreteness": 2
-   },
-   "confirmed_by": []
-  },
-  {
-   "title": "New Zealand’s ‘vague’ plan to cut emissions is unlawful, high court rules",
-   "source_id": "guardianenv",
-   "group": "alt",
-   "score": 5,
    "parts": {},
    "confirmed_by": []
   },
   {
-   "title": "Controversial Permitting Reform Bill Becomes U.S. Law",
-   "source_id": "e360",
+   "title": "The Baaja law is a preview of Democratic betrayals | Judith Levine",
+   "source_id": "guardianenv",
    "group": "policy",
    "score": 5,
    "parts": {},
    "confirmed_by": []
   },
   {
-   "title": "Renewables will soon make more power than we need. Here are at least 4 ways to use it.",
-   "source_id": "anthropocene",
-   "group": "alt",
-   "score": 5,
-   "parts": {},
-   "confirmed_by": []
-  },
-  {
-   "title": "Once mistaken for fungi, buried loaves reveal Indigenous breadmaking in the Amazon rainforest",
-   "source_id": "physorg_arch",
-   "group": "arch",
-   "score": 7,
-   "parts": {
-    "evidence": 2,
-    "scale": 2,
-    "recency": 2,
-    "confirmation": 0,
-    "concreteness": 1
-   },
-   "confirmed_by": []
-  },
-  {
    "title": "Perfume recreated by researchers using ancient techniques enters the world's largest fragrance archive",
    "source_id": "physorg_arch",
-   "group": "arch",
-   "score": 7,
-   "parts": {
-    "evidence": 2,
-    "scale": 2,
-    "recency": 2,
-    "confirmation": 0,
-    "concreteness": 1
-   },
-   "confirmed_by": []
-  },
-  {
-   "title": "Cut marks and a smashed skull reveal evidence of ancient elephant butchery",
-   "source_id": "nature",
    "group": "arch",
    "score": 7,
    "parts": {},
@@ -246,8 +172,8 @@
  ],
  "counts": {
   "candidates": 535,
-  "after_filters": 59,
-  "eligible": 17,
-  "chosen": 14
+  "after_filters": 54,
+  "eligible": 9,
+  "chosen": 9
  }
 }
