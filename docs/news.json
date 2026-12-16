@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-13T19:12:07+00:00",
- "count": 9,
+ "generated_at": "2026-12-16T00:28:47+00:00",
+ "count": 8,
  "items": [
   {
    "title": "Ancient DNA traces the origins of European dog breeds",
@@ -27,28 +27,16 @@
    "added": "2026-12-09"
   },
   {
-   "title": "Genome Study Examines Roots of Europe’s Modern Dog Breeds",
-   "source": "Archaeology Magazine (AIA)",
-   "tier": "Specialist",
+   "title": "Patrolled by wolves and grazed by bison: a walk in Europe’s last primeval forest",
+   "source": "Guardian Environment",
+   "tier": "Editorial",
    "group": "arch",
-   "date": "2026-12-11",
-   "link": "https://archaeology.org/news/2026/12/11/genome-study-examines-roots-of-europes-modern-dog-breeds/",
+   "date": "2026-12-14",
+   "link": "https://www.theguardian.com/environment/2026/dec/14/poland-biaowieza-europe-last-primeval-forest-wildwood-aoe",
    "snippet": "",
    "score": 7,
-   "source_id": "archaeology_mag",
-   "added": "2026-12-11"
-  },
-  {
-   "title": "Once mistaken for fungi, buried loaves reveal Indigenous breadmaking in the Amazon rainforest",
-   "source": "Phys.org (archaeology & fossils)",
-   "tier": "Specialist",
-   "group": "arch",
-   "date": "2026-12-11",
-   "link": "https://phys.org/news/2026-12-mistaken-fungi-loaves-reveal-indigenous.html",
-   "snippet": "",
-   "score": 7,
-   "source_id": "physorg_arch",
-   "added": "2026-12-11"
+   "source_id": "guardianenv",
+   "added": "2026-12-16"
   },
   {
    "title": "More than 50 meters of Phoenician wall and two new defensive towers uncovered at La Fonteta in Spain",
@@ -75,16 +63,28 @@
    "added": "2026-12-09"
   },
   {
-   "title": "Trump administration suspends funding to California coastal commission amid SpaceX dispute",
+   "title": "Analysis: How a surprise downturn in ‘coal-to-chemicals’ helped cut China’s CO2",
+   "source": "Carbon Brief",
+   "tier": "Editorial",
+   "group": "alt",
+   "date": "2026-12-14",
+   "link": "https://www.carbonbrief.org/analysis-how-a-surprise-downturn-in-coal-to-chemicals-helped-cut-chinas-co2",
+   "snippet": "",
+   "score": 6,
+   "source_id": "carbonbrief",
+   "added": "2026-12-16"
+  },
+  {
+   "title": "Trump’s Baaja law will fast-track controversial gas pipeline projects",
    "source": "Guardian Environment",
    "tier": "Editorial",
    "group": "policy",
-   "date": "2026-12-10",
-   "link": "https://www.theguardian.com/us-news/2026/dec/10/trump-california-coastal-commission-funding",
+   "date": "2026-12-14",
+   "link": "https://www.theguardian.com/environment/2026/dec/14/baaja-law-gas-pipeline-permits",
    "snippet": "",
    "score": 5,
    "source_id": "guardianenv",
-   "added": "2026-12-11"
+   "added": "2026-12-16"
   },
   {
    "title": "The Baaja law is a preview of Democratic betrayals | Judith Levine",
@@ -97,18 +97,6 @@
    "score": 6,
    "source_id": "guardianenv",
    "added": "2026-12-09"
-  },
-  {
-   "title": "Perfume recreated by researchers using ancient techniques enters the world's largest fragrance archive",
-   "source": "Phys.org (archaeology & fossils)",
-   "tier": "Specialist",
-   "group": "arch",
-   "date": "2026-12-10",
-   "link": "https://phys.org/news/2026-12-perfume-recreated-ancient-techniques-world.html",
-   "snippet": "",
-   "score": 7,
-   "source_id": "physorg_arch",
-   "added": "2026-12-11"
   }
  ]
 }

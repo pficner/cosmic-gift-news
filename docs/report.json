@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-13T19:12:07+00:00",
+ "generated_at": "2026-12-16T00:28:47+00:00",
  "sources": {
   "mongabay": {
    "status": "ok",
@@ -70,24 +70,26 @@
    "items": 10
   },
   "anthropocene": {
-   "status": "ok",
-   "items": 30
+   "status": "failed",
+   "reason": "ParseError: not well-formed (invalid token): line 1, column 119"
   }
  },
  "dropped": {
-  "no_topic_match": 318,
-  "alarm": 17,
-  "no_solution_signal": 45,
-  "marketing": 9,
-  "conflict": 33,
-  "explainer_not_news": 16,
-  "repeated": 23,
-  "superlative": 3,
-  "research_paper_not_news": 7,
-  "fringe": 8,
+  "no_topic_match": 281,
+  "alarm": 25,
+  "conflict": 31,
+  "fringe": 10,
   "hemp_out_of_scope": 2,
-  "carried_over_candidates": 14,
-  "below_threshold": 59
+  "explainer_not_news": 14,
+  "repeated": 18,
+  "no_solution_signal": 48,
+  "research_paper_not_news": 3,
+  "superlative": 4,
+  "marketing": 7,
+  "off_topic_or_product": 1,
+  "near_duplicate": 2,
+  "carried_over_candidates": 9,
+  "below_threshold": 60
  },
  "note": "Selection is heuristic: it reads only title, summary, date and source.",
  "chosen": [
@@ -108,19 +110,17 @@
    "confirmed_by": []
   },
   {
-   "title": "Genome Study Examines Roots of Europe’s Modern Dog Breeds",
-   "source_id": "archaeology_mag",
+   "title": "Patrolled by wolves and grazed by bison: a walk in Europe’s last primeval forest",
+   "source_id": "guardianenv",
    "group": "arch",
    "score": 7,
-   "parts": {},
-   "confirmed_by": []
-  },
-  {
-   "title": "Once mistaken for fungi, buried loaves reveal Indigenous breadmaking in the Amazon rainforest",
-   "source_id": "physorg_arch",
-   "group": "arch",
-   "score": 7,
-   "parts": {},
+   "parts": {
+    "evidence": 2,
+    "scale": 2,
+    "recency": 2,
+    "confirmation": 0,
+    "concreteness": 1
+   },
    "confirmed_by": []
   },
   {
@@ -128,13 +128,7 @@
    "source_id": "physorg_arch",
    "group": "arch",
    "score": 7,
-   "parts": {
-    "evidence": 2,
-    "scale": 1,
-    "recency": 2,
-    "confirmation": 0,
-    "concreteness": 2
-   },
+   "parts": {},
    "confirmed_by": []
   },
   {
@@ -146,11 +140,31 @@
    "confirmed_by": []
   },
   {
-   "title": "Trump administration suspends funding to California coastal commission amid SpaceX dispute",
+   "title": "Analysis: How a surprise downturn in ‘coal-to-chemicals’ helped cut China’s CO2",
+   "source_id": "carbonbrief",
+   "group": "alt",
+   "score": 6,
+   "parts": {
+    "evidence": 2,
+    "scale": 0,
+    "recency": 2,
+    "confirmation": 0,
+    "concreteness": 2
+   },
+   "confirmed_by": []
+  },
+  {
+   "title": "Trump’s Baaja law will fast-track controversial gas pipeline projects",
    "source_id": "guardianenv",
    "group": "policy",
    "score": 5,
-   "parts": {},
+   "parts": {
+    "evidence": 2,
+    "scale": 0,
+    "recency": 2,
+    "confirmation": 0,
+    "concreteness": 1
+   },
    "confirmed_by": []
   },
   {
@@ -160,20 +174,12 @@
    "score": 5,
    "parts": {},
    "confirmed_by": []
-  },
-  {
-   "title": "Perfume recreated by researchers using ancient techniques enters the world's largest fragrance archive",
-   "source_id": "physorg_arch",
-   "group": "arch",
-   "score": 7,
-   "parts": {},
-   "confirmed_by": []
   }
  ],
  "counts": {
-  "candidates": 535,
-  "after_filters": 54,
-  "eligible": 9,
-  "chosen": 9
+  "candidates": 505,
+  "after_filters": 61,
+  "eligible": 8,
+  "chosen": 8
  }
 }
