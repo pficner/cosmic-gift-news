@@ -1,30 +1,78 @@
 {
- "generated_at": "2026-12-16T00:28:47+00:00",
- "count": 8,
+ "generated_at": "2026-12-18T10:37:39+00:00",
+ "count": 10,
  "items": [
   {
-   "title": "Ancient DNA traces the origins of European dog breeds",
+   "title": "Evolution of ‘moulting’ invertebrates illuminated by priapulid worm genomes",
    "source": "Nature (news)",
    "tier": "Primary",
    "group": "arch",
-   "date": "2026-12-09",
-   "link": "https://www.nature.com/articles/d41586-026-03619-6",
+   "date": "2026-12-16",
+   "link": "https://www.nature.com/articles/d41586-026-03701-z",
    "snippet": "",
    "score": 9,
    "source_id": "nature",
-   "added": "2026-12-09"
+   "added": "2026-12-18"
   },
   {
-   "title": "Lineages leading to European dog breeds diverged by the high Middle Ages",
+   "title": "Nearly half of the world’s critical minerals agreements are secret",
+   "source": "Mongabay",
+   "tier": "Editorial",
+   "group": "policy",
+   "date": "2026-12-17",
+   "link": "https://news.mongabay.com/short-article/2026/12/nearly-half-of-the-worlds-critical-minerals-agreements-are-secret/",
+   "snippet": "",
+   "score": 8,
+   "source_id": "mongabay",
+   "added": "2026-12-18"
+  },
+  {
+   "title": "146,000-year-old discovery reveals the hidden genius of ancient humans",
+   "source": "ScienceDaily (archaeology)",
+   "tier": "Specialist",
+   "group": "arch",
+   "date": "2026-12-16",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261216061748.htm",
+   "snippet": "",
+   "score": 8,
+   "source_id": "sciencedaily_arch",
+   "added": "2026-12-18"
+  },
+  {
+   "title": "Ancient “penis worms” hold genetic secrets from the dawn of animal life",
+   "source": "ScienceDaily (archaeology)",
+   "tier": "Specialist",
+   "group": "arch",
+   "date": "2026-12-17",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261217005629.htm",
+   "snippet": "",
+   "score": 7,
+   "source_id": "sciencedaily_arch",
+   "added": "2026-12-18"
+  },
+  {
+   "title": "How 3D printing could reduce humanity’s ‘material footprint’",
    "source": "Nature (news)",
    "tier": "Primary",
-   "group": "arch",
-   "date": "2026-12-09",
-   "link": "https://www.nature.com/articles/s41586-026-11383-w",
+   "group": "tech",
+   "date": "2026-12-16",
+   "link": "https://www.nature.com/articles/d41586-026-03981-5",
    "snippet": "",
-   "score": 9,
+   "score": 7,
    "source_id": "nature",
-   "added": "2026-12-09"
+   "added": "2026-12-18"
+  },
+  {
+   "title": "Neglected carbon leakage across global metal recycling supply chains",
+   "source": "Nature (news)",
+   "tier": "Primary",
+   "group": "alt",
+   "date": "2026-12-16",
+   "link": "https://www.nature.com/articles/s41586-026-11371-0",
+   "snippet": "",
+   "score": 7,
+   "source_id": "nature",
+   "added": "2026-12-18"
   },
   {
    "title": "Patrolled by wolves and grazed by bison: a walk in Europe’s last primeval forest",
@@ -39,16 +87,16 @@
    "added": "2026-12-16"
   },
   {
-   "title": "More than 50 meters of Phoenician wall and two new defensive towers uncovered at La Fonteta in Spain",
-   "source": "Phys.org (archaeology & fossils)",
-   "tier": "Specialist",
-   "group": "arch",
-   "date": "2026-12-10",
-   "link": "https://phys.org/news/2026-12-meters-phoenician-wall-defensive-towers.html",
+   "title": "Analysis: How a surprise downturn in ‘coal-to-chemicals’ helped cut China’s CO2",
+   "source": "Carbon Brief",
+   "tier": "Editorial",
+   "group": "alt",
+   "date": "2026-12-14",
+   "link": "https://www.carbonbrief.org/analysis-how-a-surprise-downturn-in-coal-to-chemicals-helped-cut-chinas-co2",
    "snippet": "",
-   "score": 7,
-   "source_id": "physorg_arch",
-   "added": "2026-12-13"
+   "score": 6,
+   "source_id": "carbonbrief",
+   "added": "2026-12-16"
   },
   {
    "title": "Jaguar trade goes underground as law enforcement strengthens in Latin America",
@@ -63,18 +111,6 @@
    "added": "2026-12-09"
   },
   {
-   "title": "Analysis: How a surprise downturn in ‘coal-to-chemicals’ helped cut China’s CO2",
-   "source": "Carbon Brief",
-   "tier": "Editorial",
-   "group": "alt",
-   "date": "2026-12-14",
-   "link": "https://www.carbonbrief.org/analysis-how-a-surprise-downturn-in-coal-to-chemicals-helped-cut-chinas-co2",
-   "snippet": "",
-   "score": 6,
-   "source_id": "carbonbrief",
-   "added": "2026-12-16"
-  },
-  {
    "title": "Trump’s Baaja law will fast-track controversial gas pipeline projects",
    "source": "Guardian Environment",
    "tier": "Editorial",
@@ -85,18 +121,6 @@
    "score": 5,
    "source_id": "guardianenv",
    "added": "2026-12-16"
-  },
-  {
-   "title": "The Baaja law is a preview of Democratic betrayals | Judith Levine",
-   "source": "Guardian Environment",
-   "tier": "Editorial",
-   "group": "policy",
-   "date": "2026-12-08",
-   "link": "https://www.theguardian.com/commentisfree/2026/dec/08/baaja-permitting-bill-democrats-betrayal",
-   "snippet": "",
-   "score": 6,
-   "source_id": "guardianenv",
-   "added": "2026-12-09"
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T00:28:47+00:00",
+ "generated_at": "2026-12-18T10:37:39+00:00",
  "sources": {
   "mongabay": {
    "status": "ok",
@@ -70,48 +70,74 @@
    "items": 10
   },
   "anthropocene": {
-   "status": "failed",
-   "reason": "ParseError: not well-formed (invalid token): line 1, column 119"
+   "status": "ok",
+   "items": 30
   }
  },
  "dropped": {
-  "no_topic_match": 281,
-  "alarm": 25,
-  "conflict": 31,
+  "no_topic_match": 305,
+  "explainer_not_news": 19,
+  "no_solution_signal": 46,
+  "conflict": 38,
+  "alarm": 18,
+  "marketing": 8,
+  "repeated": 13,
+  "research_paper_not_news": 6,
   "fringe": 10,
-  "hemp_out_of_scope": 2,
-  "explainer_not_news": 14,
-  "repeated": 18,
-  "no_solution_signal": 48,
-  "research_paper_not_news": 3,
-  "superlative": 4,
-  "marketing": 7,
-  "off_topic_or_product": 1,
+  "hemp_out_of_scope": 1,
   "near_duplicate": 2,
-  "carried_over_candidates": 9,
-  "below_threshold": 60
+  "carried_over_candidates": 8,
+  "below_threshold": 65
  },
  "note": "Selection is heuristic: it reads only title, summary, date and source.",
  "chosen": [
   {
-   "title": "Ancient DNA traces the origins of European dog breeds",
+   "title": "Evolution of ‘moulting’ invertebrates illuminated by priapulid worm genomes",
    "source_id": "nature",
    "group": "arch",
-   "score": 8,
-   "parts": {},
+   "score": 9,
+   "parts": {
+    "evidence": 2,
+    "scale": 2,
+    "recency": 2,
+    "confirmation": 1,
+    "concreteness": 2
+   },
    "confirmed_by": []
   },
   {
-   "title": "Lineages leading to European dog breeds diverged by the high Middle Ages",
-   "source_id": "nature",
-   "group": "arch",
+   "title": "Nearly half of the world’s critical minerals agreements are secret",
+   "source_id": "mongabay",
+   "group": "policy",
    "score": 8,
-   "parts": {},
+   "parts": {
+    "evidence": 2,
+    "scale": 2,
+    "recency": 2,
+    "confirmation": 0,
+    "concreteness": 2
+   },
    "confirmed_by": []
   },
   {
-   "title": "Patrolled by wolves and grazed by bison: a walk in Europe’s last primeval forest",
-   "source_id": "guardianenv",
+   "title": "146,000-year-old discovery reveals the hidden genius of ancient humans",
+   "source_id": "sciencedaily_arch",
+   "group": "arch",
+   "score": 8,
+   "parts": {
+    "evidence": 2,
+    "scale": 0,
+    "recency": 2,
+    "confirmation": 2,
+    "concreteness": 2
+   },
+   "confirmed_by": [
+    "Phys.org (archaeology & fossils)"
+   ]
+  },
+  {
+   "title": "Ancient “penis worms” hold genetic secrets from the dawn of animal life",
+   "source_id": "sciencedaily_arch",
    "group": "arch",
    "score": 7,
    "parts": {
@@ -124,17 +150,37 @@
    "confirmed_by": []
   },
   {
-   "title": "More than 50 meters of Phoenician wall and two new defensive towers uncovered at La Fonteta in Spain",
-   "source_id": "physorg_arch",
-   "group": "arch",
+   "title": "How 3D printing could reduce humanity’s ‘material footprint’",
+   "source_id": "nature",
+   "group": "tech",
    "score": 7,
-   "parts": {},
+   "parts": {
+    "evidence": 0,
+    "scale": 2,
+    "recency": 2,
+    "confirmation": 1,
+    "concreteness": 2
+   },
    "confirmed_by": []
   },
   {
-   "title": "Jaguar trade goes underground as law enforcement strengthens in Latin America",
-   "source_id": "mongabay",
-   "group": "policy",
+   "title": "Neglected carbon leakage across global metal recycling supply chains",
+   "source_id": "nature",
+   "group": "alt",
+   "score": 7,
+   "parts": {
+    "evidence": 0,
+    "scale": 2,
+    "recency": 2,
+    "confirmation": 1,
+    "concreteness": 2
+   },
+   "confirmed_by": []
+  },
+  {
+   "title": "Patrolled by wolves and grazed by bison: a walk in Europe’s last primeval forest",
+   "source_id": "guardianenv",
+   "group": "arch",
    "score": 7,
    "parts": {},
    "confirmed_by": []
@@ -144,31 +190,19 @@
    "source_id": "carbonbrief",
    "group": "alt",
    "score": 6,
-   "parts": {
-    "evidence": 2,
-    "scale": 0,
-    "recency": 2,
-    "confirmation": 0,
-    "concreteness": 2
-   },
+   "parts": {},
+   "confirmed_by": []
+  },
+  {
+   "title": "Jaguar trade goes underground as law enforcement strengthens in Latin America",
+   "source_id": "mongabay",
+   "group": "policy",
+   "score": 6,
+   "parts": {},
    "confirmed_by": []
   },
   {
    "title": "Trump’s Baaja law will fast-track controversial gas pipeline projects",
-   "source_id": "guardianenv",
-   "group": "policy",
-   "score": 5,
-   "parts": {
-    "evidence": 2,
-    "scale": 0,
-    "recency": 2,
-    "confirmation": 0,
-    "concreteness": 1
-   },
-   "confirmed_by": []
-  },
-  {
-   "title": "The Baaja law is a preview of Democratic betrayals | Judith Levine",
    "source_id": "guardianenv",
    "group": "policy",
    "score": 5,
@@ -177,9 +211,9 @@
   }
  ],
  "counts": {
-  "candidates": 505,
-  "after_filters": 61,
-  "eligible": 8,
-  "chosen": 8
+  "candidates": 535,
+  "after_filters": 71,
+  "eligible": 12,
+  "chosen": 10
  }
 }
