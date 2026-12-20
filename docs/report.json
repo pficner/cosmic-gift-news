@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T10:37:39+00:00",
+ "generated_at": "2026-12-20T10:13:24+00:00",
  "sources": {
   "mongabay": {
    "status": "ok",
@@ -75,19 +75,19 @@
   }
  },
  "dropped": {
-  "no_topic_match": 305,
-  "explainer_not_news": 19,
-  "no_solution_signal": 46,
-  "conflict": 38,
-  "alarm": 18,
-  "marketing": 8,
-  "repeated": 13,
-  "research_paper_not_news": 6,
+  "no_topic_match": 315,
+  "alarm": 21,
+  "explainer_not_news": 17,
+  "no_solution_signal": 42,
+  "conflict": 31,
+  "repeated": 16,
+  "marketing": 7,
+  "research_paper_not_news": 4,
   "fringe": 10,
   "hemp_out_of_scope": 1,
-  "near_duplicate": 2,
-  "carried_over_candidates": 8,
-  "below_threshold": 65
+  "near_duplicate": 1,
+  "carried_over_candidates": 10,
+  "below_threshold": 70
  },
  "note": "Selection is heuristic: it reads only title, summary, date and source.",
  "chosen": [
@@ -96,11 +96,19 @@
    "source_id": "nature",
    "group": "arch",
    "score": 9,
+   "parts": {},
+   "confirmed_by": []
+  },
+  {
+   "title": "A 7,000-year-old skull reveals evidence of violence and possible human trophies in Mesolithic Europe",
+   "source_id": "physorg_arch",
+   "group": "arch",
+   "score": 8,
    "parts": {
     "evidence": 2,
     "scale": 2,
     "recency": 2,
-    "confirmation": 1,
+    "confirmation": 0,
     "concreteness": 2
    },
    "confirmed_by": []
@@ -110,9 +118,17 @@
    "source_id": "mongabay",
    "group": "policy",
    "score": 8,
+   "parts": {},
+   "confirmed_by": []
+  },
+  {
+   "title": "How far back in time do you have to go to find an Australia as hot as 2026? Ancient trees offer clues",
+   "source_id": "guardianenv",
+   "group": "arch",
+   "score": 7,
    "parts": {
     "evidence": 2,
-    "scale": 2,
+    "scale": 1,
     "recency": 2,
     "confirmation": 0,
     "concreteness": 2
@@ -120,33 +136,25 @@
    "confirmed_by": []
   },
   {
-   "title": "146,000-year-old discovery reveals the hidden genius of ancient humans",
-   "source_id": "sciencedaily_arch",
-   "group": "arch",
-   "score": 8,
+   "title": "European research funding under threat as ‘runner up’ schemes face budget cuts",
+   "source_id": "nature",
+   "group": "policy",
+   "score": 7,
    "parts": {
-    "evidence": 2,
-    "scale": 0,
+    "evidence": 0,
+    "scale": 2,
     "recency": 2,
-    "confirmation": 2,
+    "confirmation": 1,
     "concreteness": 2
    },
-   "confirmed_by": [
-    "Phys.org (archaeology & fossils)"
-   ]
+   "confirmed_by": []
   },
   {
    "title": "Ancient “penis worms” hold genetic secrets from the dawn of animal life",
    "source_id": "sciencedaily_arch",
    "group": "arch",
    "score": 7,
-   "parts": {
-    "evidence": 2,
-    "scale": 2,
-    "recency": 2,
-    "confirmation": 0,
-    "concreteness": 1
-   },
+   "parts": {},
    "confirmed_by": []
   },
   {
@@ -154,42 +162,6 @@
    "source_id": "nature",
    "group": "tech",
    "score": 7,
-   "parts": {
-    "evidence": 0,
-    "scale": 2,
-    "recency": 2,
-    "confirmation": 1,
-    "concreteness": 2
-   },
-   "confirmed_by": []
-  },
-  {
-   "title": "Neglected carbon leakage across global metal recycling supply chains",
-   "source_id": "nature",
-   "group": "alt",
-   "score": 7,
-   "parts": {
-    "evidence": 0,
-    "scale": 2,
-    "recency": 2,
-    "confirmation": 1,
-    "concreteness": 2
-   },
-   "confirmed_by": []
-  },
-  {
-   "title": "Patrolled by wolves and grazed by bison: a walk in Europe’s last primeval forest",
-   "source_id": "guardianenv",
-   "group": "arch",
-   "score": 7,
-   "parts": {},
-   "confirmed_by": []
-  },
-  {
-   "title": "Analysis: How a surprise downturn in ‘coal-to-chemicals’ helped cut China’s CO2",
-   "source_id": "carbonbrief",
-   "group": "alt",
-   "score": 6,
    "parts": {},
    "confirmed_by": []
   },
@@ -202,9 +174,9 @@
    "confirmed_by": []
   },
   {
-   "title": "Trump’s Baaja law will fast-track controversial gas pipeline projects",
-   "source_id": "guardianenv",
-   "group": "policy",
+   "title": "Analysis: How a surprise downturn in ‘coal-to-chemicals’ helped cut China’s CO2",
+   "source_id": "carbonbrief",
+   "group": "alt",
    "score": 5,
    "parts": {},
    "confirmed_by": []
@@ -213,7 +185,7 @@
  "counts": {
   "candidates": 535,
   "after_filters": 71,
-  "eligible": 12,
-  "chosen": 10
+  "eligible": 10,
+  "chosen": 9
  }
 }

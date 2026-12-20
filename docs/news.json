@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-18T10:37:39+00:00",
- "count": 10,
+ "generated_at": "2026-12-20T10:13:24+00:00",
+ "count": 9,
  "items": [
   {
    "title": "Evolution of ‘moulting’ invertebrates illuminated by priapulid worm genomes",
@@ -15,6 +15,18 @@
    "added": "2026-12-18"
   },
   {
+   "title": "A 7,000-year-old skull reveals evidence of violence and possible human trophies in Mesolithic Europe",
+   "source": "Phys.org (archaeology & fossils)",
+   "tier": "Specialist",
+   "group": "arch",
+   "date": "2026-12-18",
+   "link": "https://phys.org/news/2026-12-year-skull-reveals-evidence-violence.html",
+   "snippet": "",
+   "score": 8,
+   "source_id": "physorg_arch",
+   "added": "2026-12-20"
+  },
+  {
    "title": "Nearly half of the world’s critical minerals agreements are secret",
    "source": "Mongabay",
    "tier": "Editorial",
@@ -27,16 +39,28 @@
    "added": "2026-12-18"
   },
   {
-   "title": "146,000-year-old discovery reveals the hidden genius of ancient humans",
-   "source": "ScienceDaily (archaeology)",
-   "tier": "Specialist",
+   "title": "How far back in time do you have to go to find an Australia as hot as 2026? Ancient trees offer clues",
+   "source": "Guardian Environment",
+   "tier": "Editorial",
    "group": "arch",
-   "date": "2026-12-16",
-   "link": "https://www.sciencedaily.com/releases/2026/12/261216061748.htm",
+   "date": "2026-12-19",
+   "link": "https://www.theguardian.com/environment/2026/dec/20/tasmanias-ancient-pines-reveal-2000-years-of-summer-temperatures-and-a-dramatic-recent-rise",
    "snippet": "",
-   "score": 8,
-   "source_id": "sciencedaily_arch",
-   "added": "2026-12-18"
+   "score": 7,
+   "source_id": "guardianenv",
+   "added": "2026-12-20"
+  },
+  {
+   "title": "European research funding under threat as ‘runner up’ schemes face budget cuts",
+   "source": "Nature (news)",
+   "tier": "Primary",
+   "group": "policy",
+   "date": "2026-12-18",
+   "link": "https://www.nature.com/articles/d41586-026-03912-4",
+   "snippet": "",
+   "score": 7,
+   "source_id": "nature",
+   "added": "2026-12-20"
   },
   {
    "title": "Ancient “penis worms” hold genetic secrets from the dawn of animal life",
@@ -63,42 +87,6 @@
    "added": "2026-12-18"
   },
   {
-   "title": "Neglected carbon leakage across global metal recycling supply chains",
-   "source": "Nature (news)",
-   "tier": "Primary",
-   "group": "alt",
-   "date": "2026-12-16",
-   "link": "https://www.nature.com/articles/s41586-026-11371-0",
-   "snippet": "",
-   "score": 7,
-   "source_id": "nature",
-   "added": "2026-12-18"
-  },
-  {
-   "title": "Patrolled by wolves and grazed by bison: a walk in Europe’s last primeval forest",
-   "source": "Guardian Environment",
-   "tier": "Editorial",
-   "group": "arch",
-   "date": "2026-12-14",
-   "link": "https://www.theguardian.com/environment/2026/dec/14/poland-biaowieza-europe-last-primeval-forest-wildwood-aoe",
-   "snippet": "",
-   "score": 7,
-   "source_id": "guardianenv",
-   "added": "2026-12-16"
-  },
-  {
-   "title": "Analysis: How a surprise downturn in ‘coal-to-chemicals’ helped cut China’s CO2",
-   "source": "Carbon Brief",
-   "tier": "Editorial",
-   "group": "alt",
-   "date": "2026-12-14",
-   "link": "https://www.carbonbrief.org/analysis-how-a-surprise-downturn-in-coal-to-chemicals-helped-cut-chinas-co2",
-   "snippet": "",
-   "score": 6,
-   "source_id": "carbonbrief",
-   "added": "2026-12-16"
-  },
-  {
    "title": "Jaguar trade goes underground as law enforcement strengthens in Latin America",
    "source": "Mongabay",
    "tier": "Editorial",
@@ -111,15 +99,15 @@
    "added": "2026-12-09"
   },
   {
-   "title": "Trump’s Baaja law will fast-track controversial gas pipeline projects",
-   "source": "Guardian Environment",
+   "title": "Analysis: How a surprise downturn in ‘coal-to-chemicals’ helped cut China’s CO2",
+   "source": "Carbon Brief",
    "tier": "Editorial",
-   "group": "policy",
+   "group": "alt",
    "date": "2026-12-14",
-   "link": "https://www.theguardian.com/environment/2026/dec/14/baaja-law-gas-pipeline-permits",
+   "link": "https://www.carbonbrief.org/analysis-how-a-surprise-downturn-in-coal-to-chemicals-helped-cut-chinas-co2",
    "snippet": "",
-   "score": 5,
-   "source_id": "guardianenv",
+   "score": 6,
+   "source_id": "carbonbrief",
    "added": "2026-12-16"
   }
  ]
