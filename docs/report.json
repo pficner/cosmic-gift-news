@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T10:13:24+00:00",
+ "generated_at": "2026-12-22T11:43:27+00:00",
  "sources": {
   "mongabay": {
    "status": "ok",
@@ -75,55 +75,41 @@
   }
  },
  "dropped": {
-  "no_topic_match": 315,
-  "alarm": 21,
-  "explainer_not_news": 17,
-  "no_solution_signal": 42,
-  "conflict": 31,
-  "repeated": 16,
-  "marketing": 7,
-  "research_paper_not_news": 4,
+  "no_topic_match": 316,
+  "no_solution_signal": 48,
+  "alarm": 20,
+  "explainer_not_news": 20,
+  "repeated": 15,
+  "conflict": 26,
+  "research_paper_not_news": 2,
   "fringe": 10,
+  "marketing": 5,
   "hemp_out_of_scope": 1,
-  "near_duplicate": 1,
-  "carried_over_candidates": 10,
-  "below_threshold": 70
+  "near_duplicate": 2,
+  "carried_over_candidates": 9,
+  "below_threshold": 69
  },
  "note": "Selection is heuristic: it reads only title, summary, date and source.",
  "chosen": [
-  {
-   "title": "Evolution of ‘moulting’ invertebrates illuminated by priapulid worm genomes",
-   "source_id": "nature",
-   "group": "arch",
-   "score": 9,
-   "parts": {},
-   "confirmed_by": []
-  },
   {
    "title": "A 7,000-year-old skull reveals evidence of violence and possible human trophies in Mesolithic Europe",
    "source_id": "physorg_arch",
    "group": "arch",
    "score": 8,
-   "parts": {
-    "evidence": 2,
-    "scale": 2,
-    "recency": 2,
-    "confirmation": 0,
-    "concreteness": 2
-   },
+   "parts": {},
    "confirmed_by": []
   },
   {
-   "title": "Nearly half of the world’s critical minerals agreements are secret",
-   "source_id": "mongabay",
-   "group": "policy",
+   "title": "Evolution of ‘moulting’ invertebrates illuminated by priapulid worm genomes",
+   "source_id": "nature",
+   "group": "arch",
    "score": 8,
    "parts": {},
    "confirmed_by": []
   },
   {
-   "title": "How far back in time do you have to go to find an Australia as hot as 2026? Ancient trees offer clues",
-   "source_id": "guardianenv",
+   "title": "Rising sea levels changed how the Mediterranean's last hunter-gatherers sourced their food",
+   "source_id": "physorg_arch",
    "group": "arch",
    "score": 7,
    "parts": {
@@ -136,41 +122,55 @@
    "confirmed_by": []
   },
   {
-   "title": "European research funding under threat as ‘runner up’ schemes face budget cuts",
-   "source_id": "nature",
-   "group": "policy",
+   "title": "Did the Vikings Make It All the Way to Cuba? A Possible Shipwreck Could Reveal a Lost Chapter of History",
+   "source_id": "smithsonian",
+   "group": "arch",
    "score": 7,
    "parts": {
-    "evidence": 0,
-    "scale": 2,
+    "evidence": 2,
+    "scale": 1,
     "recency": 2,
-    "confirmation": 1,
+    "confirmation": 0,
     "concreteness": 2
    },
    "confirmed_by": []
   },
   {
-   "title": "Ancient “penis worms” hold genetic secrets from the dawn of animal life",
-   "source_id": "sciencedaily_arch",
+   "title": "How far back in time do you have to go to find an Australia as hot as 2026? Ancient trees offer clues",
+   "source_id": "guardianenv",
    "group": "arch",
    "score": 7,
    "parts": {},
    "confirmed_by": []
   },
   {
-   "title": "How 3D printing could reduce humanity’s ‘material footprint’",
+   "title": "European research funding under threat as ‘runner up’ schemes face budget cuts",
    "source_id": "nature",
-   "group": "tech",
+   "group": "policy",
    "score": 7,
    "parts": {},
    "confirmed_by": []
   },
   {
-   "title": "Jaguar trade goes underground as law enforcement strengthens in Latin America",
+   "title": "Nearly half of the world’s critical minerals agreements are secret",
    "source_id": "mongabay",
    "group": "policy",
-   "score": 6,
+   "score": 7,
    "parts": {},
+   "confirmed_by": []
+  },
+  {
+   "title": "He was a climate change warrior in the Senate. Then he championed Trump’s permitting law",
+   "source_id": "guardianenv",
+   "group": "policy",
+   "score": 5,
+   "parts": {
+    "evidence": 2,
+    "scale": 0,
+    "recency": 2,
+    "confirmation": 0,
+    "concreteness": 1
+   },
    "confirmed_by": []
   },
   {
@@ -180,12 +180,20 @@
    "score": 5,
    "parts": {},
    "confirmed_by": []
+  },
+  {
+   "title": "Jaguar trade goes underground as law enforcement strengthens in Latin America",
+   "source_id": "mongabay",
+   "group": "policy",
+   "score": 5,
+   "parts": {},
+   "confirmed_by": []
   }
  ],
  "counts": {
   "candidates": 535,
-  "after_filters": 71,
+  "after_filters": 72,
   "eligible": 10,
-  "chosen": 9
+  "chosen": 10
  }
 }

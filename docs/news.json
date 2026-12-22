@@ -1,19 +1,7 @@
 {
- "generated_at": "2026-12-20T10:13:24+00:00",
- "count": 9,
+ "generated_at": "2026-12-22T11:43:27+00:00",
+ "count": 10,
  "items": [
-  {
-   "title": "Evolution of ‘moulting’ invertebrates illuminated by priapulid worm genomes",
-   "source": "Nature (news)",
-   "tier": "Primary",
-   "group": "arch",
-   "date": "2026-12-16",
-   "link": "https://www.nature.com/articles/d41586-026-03701-z",
-   "snippet": "",
-   "score": 9,
-   "source_id": "nature",
-   "added": "2026-12-18"
-  },
   {
    "title": "A 7,000-year-old skull reveals evidence of violence and possible human trophies in Mesolithic Europe",
    "source": "Phys.org (archaeology & fossils)",
@@ -27,16 +15,40 @@
    "added": "2026-12-20"
   },
   {
-   "title": "Nearly half of the world’s critical minerals agreements are secret",
-   "source": "Mongabay",
-   "tier": "Editorial",
-   "group": "policy",
-   "date": "2026-12-17",
-   "link": "https://news.mongabay.com/short-article/2026/12/nearly-half-of-the-worlds-critical-minerals-agreements-are-secret/",
+   "title": "Evolution of ‘moulting’ invertebrates illuminated by priapulid worm genomes",
+   "source": "Nature (news)",
+   "tier": "Primary",
+   "group": "arch",
+   "date": "2026-12-16",
+   "link": "https://www.nature.com/articles/d41586-026-03701-z",
    "snippet": "",
-   "score": 8,
-   "source_id": "mongabay",
+   "score": 9,
+   "source_id": "nature",
    "added": "2026-12-18"
+  },
+  {
+   "title": "Rising sea levels changed how the Mediterranean's last hunter-gatherers sourced their food",
+   "source": "Phys.org (archaeology & fossils)",
+   "tier": "Specialist",
+   "group": "arch",
+   "date": "2026-12-21",
+   "link": "https://phys.org/news/2026-12-sea-mediterranean-hunter-sourced-food.html",
+   "snippet": "",
+   "score": 7,
+   "source_id": "physorg_arch",
+   "added": "2026-12-22"
+  },
+  {
+   "title": "Did the Vikings Make It All the Way to Cuba? A Possible Shipwreck Could Reveal a Lost Chapter of History",
+   "source": "Smithsonian Magazine",
+   "tier": "Editorial",
+   "group": "arch",
+   "date": "2026-12-21",
+   "link": "https://www.smithsonianmag.com/smart-news/did-the-vikings-make-it-all-the-way-to-cuba-a-possible-shipwreck-could-reveal-a-lost-chapter-of-history-180990089/",
+   "snippet": "",
+   "score": 7,
+   "source_id": "smithsonian",
+   "added": "2026-12-22"
   },
   {
    "title": "How far back in time do you have to go to find an Australia as hot as 2026? Ancient trees offer clues",
@@ -63,40 +75,28 @@
    "added": "2026-12-20"
   },
   {
-   "title": "Ancient “penis worms” hold genetic secrets from the dawn of animal life",
-   "source": "ScienceDaily (archaeology)",
-   "tier": "Specialist",
-   "group": "arch",
-   "date": "2026-12-17",
-   "link": "https://www.sciencedaily.com/releases/2026/12/261217005629.htm",
-   "snippet": "",
-   "score": 7,
-   "source_id": "sciencedaily_arch",
-   "added": "2026-12-18"
-  },
-  {
-   "title": "How 3D printing could reduce humanity’s ‘material footprint’",
-   "source": "Nature (news)",
-   "tier": "Primary",
-   "group": "tech",
-   "date": "2026-12-16",
-   "link": "https://www.nature.com/articles/d41586-026-03981-5",
-   "snippet": "",
-   "score": 7,
-   "source_id": "nature",
-   "added": "2026-12-18"
-  },
-  {
-   "title": "Jaguar trade goes underground as law enforcement strengthens in Latin America",
+   "title": "Nearly half of the world’s critical minerals agreements are secret",
    "source": "Mongabay",
    "tier": "Editorial",
    "group": "policy",
-   "date": "2026-12-08",
-   "link": "https://news.mongabay.com/2026/12/jaguar-trade-goes-underground-as-law-enforcement-strengthens-in-latin-america/",
+   "date": "2026-12-17",
+   "link": "https://news.mongabay.com/short-article/2026/12/nearly-half-of-the-worlds-critical-minerals-agreements-are-secret/",
    "snippet": "",
    "score": 8,
    "source_id": "mongabay",
-   "added": "2026-12-09"
+   "added": "2026-12-18"
+  },
+  {
+   "title": "He was a climate change warrior in the Senate. Then he championed Trump’s permitting law",
+   "source": "Guardian Environment",
+   "tier": "Editorial",
+   "group": "policy",
+   "date": "2026-12-21",
+   "link": "https://www.theguardian.com/environment/2026/dec/21/sheldon-whitehouse-senate-baaja-climate",
+   "snippet": "",
+   "score": 5,
+   "source_id": "guardianenv",
+   "added": "2026-12-22"
   },
   {
    "title": "Analysis: How a surprise downturn in ‘coal-to-chemicals’ helped cut China’s CO2",
@@ -109,6 +109,18 @@
    "score": 6,
    "source_id": "carbonbrief",
    "added": "2026-12-16"
+  },
+  {
+   "title": "Jaguar trade goes underground as law enforcement strengthens in Latin America",
+   "source": "Mongabay",
+   "tier": "Editorial",
+   "group": "policy",
+   "date": "2026-12-08",
+   "link": "https://news.mongabay.com/2026/12/jaguar-trade-goes-underground-as-law-enforcement-strengthens-in-latin-america/",
+   "snippet": "",
+   "score": 8,
+   "source_id": "mongabay",
+   "added": "2026-12-09"
   }
  ]
 }
