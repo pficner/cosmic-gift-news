@@ -1,19 +1,7 @@
 {
- "generated_at": "2026-12-22T11:43:27+00:00",
- "count": 10,
+ "generated_at": "2026-12-24T11:38:38+00:00",
+ "count": 8,
  "items": [
-  {
-   "title": "A 7,000-year-old skull reveals evidence of violence and possible human trophies in Mesolithic Europe",
-   "source": "Phys.org (archaeology & fossils)",
-   "tier": "Specialist",
-   "group": "arch",
-   "date": "2026-12-18",
-   "link": "https://phys.org/news/2026-12-year-skull-reveals-evidence-violence.html",
-   "snippet": "",
-   "score": 8,
-   "source_id": "physorg_arch",
-   "added": "2026-12-20"
-  },
   {
    "title": "Evolution of ‘moulting’ invertebrates illuminated by priapulid worm genomes",
    "source": "Nature (news)",
@@ -25,6 +13,30 @@
    "score": 9,
    "source_id": "nature",
    "added": "2026-12-18"
+  },
+  {
+   "title": "Could the Star of Bethlehem Have Been a Real Celestial Object? A New Study Suggests It Would Have Defied the Laws of Physics",
+   "source": "Smithsonian Magazine",
+   "tier": "Editorial",
+   "group": "policy",
+   "date": "2026-12-23",
+   "link": "https://www.smithsonianmag.com/smart-news/could-the-star-of-bethlehem-have-been-a-real-celestial-object-a-new-study-suggests-it-would-have-defied-the-laws-of-physics-180990109/",
+   "snippet": "",
+   "score": 7,
+   "source_id": "smithsonian",
+   "added": "2026-12-24"
+  },
+  {
+   "title": "Ancient teeth in southern China are from an unresolved hominin lineage",
+   "source": "Nature (news)",
+   "tier": "Primary",
+   "group": "arch",
+   "date": "2026-12-23",
+   "link": "https://www.nature.com/articles/d41586-026-03609-8",
+   "snippet": "",
+   "score": 7,
+   "source_id": "nature",
+   "added": "2026-12-24"
   },
   {
    "title": "Rising sea levels changed how the Mediterranean's last hunter-gatherers sourced their food",
@@ -51,27 +63,15 @@
    "added": "2026-12-22"
   },
   {
-   "title": "How far back in time do you have to go to find an Australia as hot as 2026? Ancient trees offer clues",
-   "source": "Guardian Environment",
-   "tier": "Editorial",
+   "title": "A 7,000-year-old skull reveals evidence of violence and possible human trophies in Mesolithic Europe",
+   "source": "Phys.org (archaeology & fossils)",
+   "tier": "Specialist",
    "group": "arch",
-   "date": "2026-12-19",
-   "link": "https://www.theguardian.com/environment/2026/dec/20/tasmanias-ancient-pines-reveal-2000-years-of-summer-temperatures-and-a-dramatic-recent-rise",
-   "snippet": "",
-   "score": 7,
-   "source_id": "guardianenv",
-   "added": "2026-12-20"
-  },
-  {
-   "title": "European research funding under threat as ‘runner up’ schemes face budget cuts",
-   "source": "Nature (news)",
-   "tier": "Primary",
-   "group": "policy",
    "date": "2026-12-18",
-   "link": "https://www.nature.com/articles/d41586-026-03912-4",
+   "link": "https://phys.org/news/2026-12-year-skull-reveals-evidence-violence.html",
    "snippet": "",
-   "score": 7,
-   "source_id": "nature",
+   "score": 8,
+   "source_id": "physorg_arch",
    "added": "2026-12-20"
   },
   {
@@ -97,30 +97,6 @@
    "score": 5,
    "source_id": "guardianenv",
    "added": "2026-12-22"
-  },
-  {
-   "title": "Analysis: How a surprise downturn in ‘coal-to-chemicals’ helped cut China’s CO2",
-   "source": "Carbon Brief",
-   "tier": "Editorial",
-   "group": "alt",
-   "date": "2026-12-14",
-   "link": "https://www.carbonbrief.org/analysis-how-a-surprise-downturn-in-coal-to-chemicals-helped-cut-chinas-co2",
-   "snippet": "",
-   "score": 6,
-   "source_id": "carbonbrief",
-   "added": "2026-12-16"
-  },
-  {
-   "title": "Jaguar trade goes underground as law enforcement strengthens in Latin America",
-   "source": "Mongabay",
-   "tier": "Editorial",
-   "group": "policy",
-   "date": "2026-12-08",
-   "link": "https://news.mongabay.com/2026/12/jaguar-trade-goes-underground-as-law-enforcement-strengthens-in-latin-america/",
-   "snippet": "",
-   "score": 8,
-   "source_id": "mongabay",
-   "added": "2026-12-09"
   }
  ]
 }

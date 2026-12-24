@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T11:43:27+00:00",
+ "generated_at": "2026-12-24T11:38:38+00:00",
  "sources": {
   "mongabay": {
    "status": "ok",
@@ -75,30 +75,23 @@
   }
  },
  "dropped": {
-  "no_topic_match": 316,
-  "no_solution_signal": 48,
-  "alarm": 20,
-  "explainer_not_news": 20,
-  "repeated": 15,
-  "conflict": 26,
+  "no_topic_match": 318,
+  "conflict": 27,
+  "no_solution_signal": 52,
+  "explainer_not_news": 14,
+  "alarm": 15,
+  "repeated": 14,
   "research_paper_not_news": 2,
-  "fringe": 10,
-  "marketing": 5,
-  "hemp_out_of_scope": 1,
-  "near_duplicate": 2,
+  "marketing": 7,
+  "not_an_article": 1,
+  "fringe": 9,
+  "hemp_out_of_scope": 2,
+  "near_duplicate": 3,
   "carried_over_candidates": 9,
-  "below_threshold": 69
+  "below_threshold": 72
  },
  "note": "Selection is heuristic: it reads only title, summary, date and source.",
  "chosen": [
-  {
-   "title": "A 7,000-year-old skull reveals evidence of violence and possible human trophies in Mesolithic Europe",
-   "source_id": "physorg_arch",
-   "group": "arch",
-   "score": 8,
-   "parts": {},
-   "confirmed_by": []
-  },
   {
    "title": "Evolution of ‘moulting’ invertebrates illuminated by priapulid worm genomes",
    "source_id": "nature",
@@ -108,17 +101,41 @@
    "confirmed_by": []
   },
   {
-   "title": "Rising sea levels changed how the Mediterranean's last hunter-gatherers sourced their food",
-   "source_id": "physorg_arch",
+   "title": "Could the Star of Bethlehem Have Been a Real Celestial Object? A New Study Suggests It Would Have Defied the Laws of Physics",
+   "source_id": "smithsonian",
+   "group": "policy",
+   "score": 7,
+   "parts": {
+    "evidence": 2,
+    "scale": 0,
+    "recency": 2,
+    "confirmation": 2,
+    "concreteness": 1
+   },
+   "confirmed_by": [
+    "Phys.org (archaeology & fossils)"
+   ]
+  },
+  {
+   "title": "Ancient teeth in southern China are from an unresolved hominin lineage",
+   "source_id": "nature",
    "group": "arch",
    "score": 7,
    "parts": {
     "evidence": 2,
-    "scale": 1,
+    "scale": 0,
     "recency": 2,
-    "confirmation": 0,
+    "confirmation": 1,
     "concreteness": 2
    },
+   "confirmed_by": []
+  },
+  {
+   "title": "Rising sea levels changed how the Mediterranean's last hunter-gatherers sourced their food",
+   "source_id": "physorg_arch",
+   "group": "arch",
+   "score": 7,
+   "parts": {},
    "confirmed_by": []
   },
   {
@@ -126,27 +143,13 @@
    "source_id": "smithsonian",
    "group": "arch",
    "score": 7,
-   "parts": {
-    "evidence": 2,
-    "scale": 1,
-    "recency": 2,
-    "confirmation": 0,
-    "concreteness": 2
-   },
-   "confirmed_by": []
-  },
-  {
-   "title": "How far back in time do you have to go to find an Australia as hot as 2026? Ancient trees offer clues",
-   "source_id": "guardianenv",
-   "group": "arch",
-   "score": 7,
    "parts": {},
    "confirmed_by": []
   },
   {
-   "title": "European research funding under threat as ‘runner up’ schemes face budget cuts",
-   "source_id": "nature",
-   "group": "policy",
+   "title": "A 7,000-year-old skull reveals evidence of violence and possible human trophies in Mesolithic Europe",
+   "source_id": "physorg_arch",
+   "group": "arch",
    "score": 7,
    "parts": {},
    "confirmed_by": []
@@ -164,36 +167,14 @@
    "source_id": "guardianenv",
    "group": "policy",
    "score": 5,
-   "parts": {
-    "evidence": 2,
-    "scale": 0,
-    "recency": 2,
-    "confirmation": 0,
-    "concreteness": 1
-   },
-   "confirmed_by": []
-  },
-  {
-   "title": "Analysis: How a surprise downturn in ‘coal-to-chemicals’ helped cut China’s CO2",
-   "source_id": "carbonbrief",
-   "group": "alt",
-   "score": 5,
-   "parts": {},
-   "confirmed_by": []
-  },
-  {
-   "title": "Jaguar trade goes underground as law enforcement strengthens in Latin America",
-   "source_id": "mongabay",
-   "group": "policy",
-   "score": 5,
    "parts": {},
    "confirmed_by": []
   }
  ],
  "counts": {
   "candidates": 535,
-  "after_filters": 72,
-  "eligible": 10,
-  "chosen": 10
+  "after_filters": 74,
+  "eligible": 8,
+  "chosen": 8
  }
 }
