@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T11:38:38+00:00",
+ "generated_at": "2026-12-26T11:02:53+00:00",
  "sources": {
   "mongabay": {
    "status": "ok",
@@ -30,8 +30,8 @@
    "items": 10
   },
   "nature": {
-   "status": "ok",
-   "items": 75
+   "status": "failed",
+   "reason": "HTTP 503"
   },
   "ieee": {
    "status": "ok",
@@ -75,72 +75,24 @@
   }
  },
  "dropped": {
-  "no_topic_match": 318,
-  "conflict": 27,
-  "no_solution_signal": 52,
-  "explainer_not_news": 14,
-  "alarm": 15,
-  "repeated": 14,
-  "research_paper_not_news": 2,
-  "marketing": 7,
-  "not_an_article": 1,
+  "no_topic_match": 272,
+  "alarm": 16,
+  "conflict": 28,
+  "explainer_not_news": 10,
+  "repeated": 11,
+  "no_solution_signal": 36,
+  "marketing": 5,
   "fringe": 9,
   "hemp_out_of_scope": 2,
-  "near_duplicate": 3,
-  "carried_over_candidates": 9,
-  "below_threshold": 72
+  "near_duplicate": 2,
+  "carried_over_candidates": 8,
+  "below_threshold": 73
  },
  "note": "Selection is heuristic: it reads only title, summary, date and source.",
  "chosen": [
   {
-   "title": "Evolution of ‘moulting’ invertebrates illuminated by priapulid worm genomes",
-   "source_id": "nature",
-   "group": "arch",
-   "score": 8,
-   "parts": {},
-   "confirmed_by": []
-  },
-  {
-   "title": "Could the Star of Bethlehem Have Been a Real Celestial Object? A New Study Suggests It Would Have Defied the Laws of Physics",
-   "source_id": "smithsonian",
-   "group": "policy",
-   "score": 7,
-   "parts": {
-    "evidence": 2,
-    "scale": 0,
-    "recency": 2,
-    "confirmation": 2,
-    "concreteness": 1
-   },
-   "confirmed_by": [
-    "Phys.org (archaeology & fossils)"
-   ]
-  },
-  {
    "title": "Ancient teeth in southern China are from an unresolved hominin lineage",
    "source_id": "nature",
-   "group": "arch",
-   "score": 7,
-   "parts": {
-    "evidence": 2,
-    "scale": 0,
-    "recency": 2,
-    "confirmation": 1,
-    "concreteness": 2
-   },
-   "confirmed_by": []
-  },
-  {
-   "title": "Rising sea levels changed how the Mediterranean's last hunter-gatherers sourced their food",
-   "source_id": "physorg_arch",
-   "group": "arch",
-   "score": 7,
-   "parts": {},
-   "confirmed_by": []
-  },
-  {
-   "title": "Did the Vikings Make It All the Way to Cuba? A Possible Shipwreck Could Reveal a Lost Chapter of History",
-   "source_id": "smithsonian",
    "group": "arch",
    "score": 7,
    "parts": {},
@@ -155,26 +107,26 @@
    "confirmed_by": []
   },
   {
-   "title": "Nearly half of the world’s critical minerals agreements are secret",
-   "source_id": "mongabay",
-   "group": "policy",
+   "title": "Evolution of ‘moulting’ invertebrates illuminated by priapulid worm genomes",
+   "source_id": "nature",
+   "group": "arch",
    "score": 7,
    "parts": {},
    "confirmed_by": []
   },
   {
-   "title": "He was a climate change warrior in the Senate. Then he championed Trump’s permitting law",
-   "source_id": "guardianenv",
+   "title": "Nearly half of the world’s critical minerals agreements are secret",
+   "source_id": "mongabay",
    "group": "policy",
-   "score": 5,
+   "score": 6,
    "parts": {},
    "confirmed_by": []
   }
  ],
  "counts": {
-  "candidates": 535,
-  "after_filters": 74,
-  "eligible": 8,
-  "chosen": 8
+  "candidates": 460,
+  "after_filters": 71,
+  "eligible": 4,
+  "chosen": 4
  }
 }

@@ -1,31 +1,7 @@
 {
- "generated_at": "2026-12-24T11:38:38+00:00",
- "count": 8,
+ "generated_at": "2026-12-26T11:02:53+00:00",
+ "count": 4,
  "items": [
-  {
-   "title": "Evolution of ‘moulting’ invertebrates illuminated by priapulid worm genomes",
-   "source": "Nature (news)",
-   "tier": "Primary",
-   "group": "arch",
-   "date": "2026-12-16",
-   "link": "https://www.nature.com/articles/d41586-026-03701-z",
-   "snippet": "",
-   "score": 9,
-   "source_id": "nature",
-   "added": "2026-12-18"
-  },
-  {
-   "title": "Could the Star of Bethlehem Have Been a Real Celestial Object? A New Study Suggests It Would Have Defied the Laws of Physics",
-   "source": "Smithsonian Magazine",
-   "tier": "Editorial",
-   "group": "policy",
-   "date": "2026-12-23",
-   "link": "https://www.smithsonianmag.com/smart-news/could-the-star-of-bethlehem-have-been-a-real-celestial-object-a-new-study-suggests-it-would-have-defied-the-laws-of-physics-180990109/",
-   "snippet": "",
-   "score": 7,
-   "source_id": "smithsonian",
-   "added": "2026-12-24"
-  },
   {
    "title": "Ancient teeth in southern China are from an unresolved hominin lineage",
    "source": "Nature (news)",
@@ -37,30 +13,6 @@
    "score": 7,
    "source_id": "nature",
    "added": "2026-12-24"
-  },
-  {
-   "title": "Rising sea levels changed how the Mediterranean's last hunter-gatherers sourced their food",
-   "source": "Phys.org (archaeology & fossils)",
-   "tier": "Specialist",
-   "group": "arch",
-   "date": "2026-12-21",
-   "link": "https://phys.org/news/2026-12-sea-mediterranean-hunter-sourced-food.html",
-   "snippet": "",
-   "score": 7,
-   "source_id": "physorg_arch",
-   "added": "2026-12-22"
-  },
-  {
-   "title": "Did the Vikings Make It All the Way to Cuba? A Possible Shipwreck Could Reveal a Lost Chapter of History",
-   "source": "Smithsonian Magazine",
-   "tier": "Editorial",
-   "group": "arch",
-   "date": "2026-12-21",
-   "link": "https://www.smithsonianmag.com/smart-news/did-the-vikings-make-it-all-the-way-to-cuba-a-possible-shipwreck-could-reveal-a-lost-chapter-of-history-180990089/",
-   "snippet": "",
-   "score": 7,
-   "source_id": "smithsonian",
-   "added": "2026-12-22"
   },
   {
    "title": "A 7,000-year-old skull reveals evidence of violence and possible human trophies in Mesolithic Europe",
@@ -75,6 +27,18 @@
    "added": "2026-12-20"
   },
   {
+   "title": "Evolution of ‘moulting’ invertebrates illuminated by priapulid worm genomes",
+   "source": "Nature (news)",
+   "tier": "Primary",
+   "group": "arch",
+   "date": "2026-12-16",
+   "link": "https://www.nature.com/articles/d41586-026-03701-z",
+   "snippet": "",
+   "score": 9,
+   "source_id": "nature",
+   "added": "2026-12-18"
+  },
+  {
    "title": "Nearly half of the world’s critical minerals agreements are secret",
    "source": "Mongabay",
    "tier": "Editorial",
@@ -85,18 +49,6 @@
    "score": 8,
    "source_id": "mongabay",
    "added": "2026-12-18"
-  },
-  {
-   "title": "He was a climate change warrior in the Senate. Then he championed Trump’s permitting law",
-   "source": "Guardian Environment",
-   "tier": "Editorial",
-   "group": "policy",
-   "date": "2026-12-21",
-   "link": "https://www.theguardian.com/environment/2026/dec/21/sheldon-whitehouse-senate-baaja-climate",
-   "snippet": "",
-   "score": 5,
-   "source_id": "guardianenv",
-   "added": "2026-12-22"
   }
  ]
 }
