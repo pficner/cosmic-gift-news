@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T11:02:53+00:00",
+ "generated_at": "2026-12-28T13:18:02+00:00",
  "sources": {
   "mongabay": {
    "status": "ok",
@@ -47,7 +47,7 @@
   },
   "bbcsci": {
    "status": "ok",
-   "items": 42
+   "items": 41
   },
   "guardianenv": {
    "status": "ok",
@@ -75,37 +75,21 @@
   }
  },
  "dropped": {
-  "no_topic_match": 272,
-  "alarm": 16,
-  "conflict": 28,
+  "no_topic_match": 273,
+  "alarm": 17,
   "explainer_not_news": 10,
-  "repeated": 11,
-  "no_solution_signal": 36,
+  "repeated": 9,
+  "conflict": 24,
+  "no_solution_signal": 37,
   "marketing": 5,
-  "fringe": 9,
-  "hemp_out_of_scope": 2,
+  "fringe": 10,
+  "hemp_out_of_scope": 3,
   "near_duplicate": 2,
-  "carried_over_candidates": 8,
-  "below_threshold": 73
+  "carried_over_candidates": 4,
+  "below_threshold": 71
  },
  "note": "Selection is heuristic: it reads only title, summary, date and source.",
  "chosen": [
-  {
-   "title": "Ancient teeth in southern China are from an unresolved hominin lineage",
-   "source_id": "nature",
-   "group": "arch",
-   "score": 7,
-   "parts": {},
-   "confirmed_by": []
-  },
-  {
-   "title": "A 7,000-year-old skull reveals evidence of violence and possible human trophies in Mesolithic Europe",
-   "source_id": "physorg_arch",
-   "group": "arch",
-   "score": 7,
-   "parts": {},
-   "confirmed_by": []
-  },
   {
    "title": "Evolution of ‘moulting’ invertebrates illuminated by priapulid worm genomes",
    "source_id": "nature",
@@ -124,9 +108,9 @@
   }
  ],
  "counts": {
-  "candidates": 460,
+  "candidates": 459,
   "after_filters": 71,
-  "eligible": 4,
-  "chosen": 4
+  "eligible": 2,
+  "chosen": 2
  }
 }

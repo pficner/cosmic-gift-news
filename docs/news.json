@@ -1,31 +1,7 @@
 {
- "generated_at": "2026-12-26T11:02:53+00:00",
- "count": 4,
+ "generated_at": "2026-12-28T13:18:02+00:00",
+ "count": 2,
  "items": [
-  {
-   "title": "Ancient teeth in southern China are from an unresolved hominin lineage",
-   "source": "Nature (news)",
-   "tier": "Primary",
-   "group": "arch",
-   "date": "2026-12-23",
-   "link": "https://www.nature.com/articles/d41586-026-03609-8",
-   "snippet": "",
-   "score": 7,
-   "source_id": "nature",
-   "added": "2026-12-24"
-  },
-  {
-   "title": "A 7,000-year-old skull reveals evidence of violence and possible human trophies in Mesolithic Europe",
-   "source": "Phys.org (archaeology & fossils)",
-   "tier": "Specialist",
-   "group": "arch",
-   "date": "2026-12-18",
-   "link": "https://phys.org/news/2026-12-year-skull-reveals-evidence-violence.html",
-   "snippet": "",
-   "score": 8,
-   "source_id": "physorg_arch",
-   "added": "2026-12-20"
-  },
   {
    "title": "Evolution of ‘moulting’ invertebrates illuminated by priapulid worm genomes",
    "source": "Nature (news)",
