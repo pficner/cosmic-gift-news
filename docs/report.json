@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T13:18:02+00:00",
+ "generated_at": "2026-12-30T11:57:45+00:00",
  "sources": {
   "mongabay": {
    "status": "ok",
@@ -30,8 +30,8 @@
    "items": 10
   },
   "nature": {
-   "status": "failed",
-   "reason": "HTTP 503"
+   "status": "ok",
+   "items": 75
   },
   "ieee": {
    "status": "ok",
@@ -75,42 +75,64 @@
   }
  },
  "dropped": {
-  "no_topic_match": 273,
-  "alarm": 17,
-  "explainer_not_news": 10,
+  "conflict": 25,
+  "no_topic_match": 321,
+  "explainer_not_news": 16,
+  "no_solution_signal": 50,
+  "alarm": 15,
   "repeated": 9,
-  "conflict": 24,
-  "no_solution_signal": 37,
+  "research_paper_not_news": 2,
   "marketing": 5,
-  "fringe": 10,
-  "hemp_out_of_scope": 3,
-  "near_duplicate": 2,
-  "carried_over_candidates": 4,
-  "below_threshold": 71
+  "superlative": 1,
+  "fringe": 11,
+  "hemp_out_of_scope": 2,
+  "near_duplicate": 1,
+  "carried_over_candidates": 2,
+  "below_threshold": 75
  },
  "note": "Selection is heuristic: it reads only title, summary, date and source.",
  "chosen": [
   {
-   "title": "Evolution of ‘moulting’ invertebrates illuminated by priapulid worm genomes",
-   "source_id": "nature",
+   "title": "EU antideforestation law goes into effect — finally",
+   "source_id": "mongabay",
+   "group": "policy",
+   "score": 8,
+   "parts": {
+    "evidence": 2,
+    "scale": 2,
+    "recency": 2,
+    "confirmation": 0,
+    "concreteness": 2
+   },
+   "confirmed_by": []
+  },
+  {
+   "title": "Off Canada’s Pacific coast, scientists and Indigenous nations uncover the secrets of the deep",
+   "source_id": "mongabay",
    "group": "arch",
    "score": 7,
-   "parts": {},
+   "parts": {
+    "evidence": 2,
+    "scale": 2,
+    "recency": 2,
+    "confirmation": 0,
+    "concreteness": 1
+   },
    "confirmed_by": []
   },
   {
    "title": "Nearly half of the world’s critical minerals agreements are secret",
    "source_id": "mongabay",
    "group": "policy",
-   "score": 6,
+   "score": 5,
    "parts": {},
    "confirmed_by": []
   }
  ],
  "counts": {
-  "candidates": 459,
-  "after_filters": 71,
-  "eligible": 2,
-  "chosen": 2
+  "candidates": 534,
+  "after_filters": 77,
+  "eligible": 3,
+  "chosen": 3
  }
 }

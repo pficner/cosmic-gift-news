@@ -1,18 +1,30 @@
 {
- "generated_at": "2026-12-28T13:18:02+00:00",
- "count": 2,
+ "generated_at": "2026-12-30T11:57:45+00:00",
+ "count": 3,
  "items": [
   {
-   "title": "Evolution of ‘moulting’ invertebrates illuminated by priapulid worm genomes",
-   "source": "Nature (news)",
-   "tier": "Primary",
-   "group": "arch",
-   "date": "2026-12-16",
-   "link": "https://www.nature.com/articles/d41586-026-03701-z",
+   "title": "EU antideforestation law goes into effect — finally",
+   "source": "Mongabay",
+   "tier": "Editorial",
+   "group": "policy",
+   "date": "2026-12-30",
+   "link": "https://news.mongabay.com/short-article/2026/12/eu-antideforestation-law-goes-into-effect-finally/",
    "snippet": "",
-   "score": 9,
-   "source_id": "nature",
-   "added": "2026-12-18"
+   "score": 8,
+   "source_id": "mongabay",
+   "added": "2026-12-30"
+  },
+  {
+   "title": "Off Canada’s Pacific coast, scientists and Indigenous nations uncover the secrets of the deep",
+   "source": "Mongabay",
+   "tier": "Editorial",
+   "group": "arch",
+   "date": "2026-12-30",
+   "link": "https://news.mongabay.com/2026/12/off-canadas-pacific-coast-scientists-and-indigenous-nations-uncover-the-secrets-of-the-deep/",
+   "snippet": "",
+   "score": 7,
+   "source_id": "mongabay",
+   "added": "2026-12-30"
   },
   {
    "title": "Nearly half of the world’s critical minerals agreements are secret",
