@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T11:57:45+00:00",
+ "generated_at": "2027-01-01T12:54:42+00:00",
  "sources": {
   "mongabay": {
    "status": "ok",
@@ -38,8 +38,8 @@
    "items": 30
   },
   "mittr": {
-   "status": "ok",
-   "items": 10
+   "status": "failed",
+   "reason": "ParseError: not well-formed (invalid token): line 262, column 245"
   },
   "ars": {
    "status": "ok",
@@ -47,7 +47,7 @@
   },
   "bbcsci": {
    "status": "ok",
-   "items": 41
+   "items": 42
   },
   "guardianenv": {
    "status": "ok",
@@ -75,20 +75,21 @@
   }
  },
  "dropped": {
-  "conflict": 25,
-  "no_topic_match": 321,
+  "no_topic_match": 307,
   "explainer_not_news": 16,
-  "no_solution_signal": 50,
-  "alarm": 15,
-  "repeated": 9,
+  "no_solution_signal": 49,
+  "conflict": 26,
+  "repeated": 10,
+  "alarm": 20,
   "research_paper_not_news": 2,
   "marketing": 5,
-  "superlative": 1,
-  "fringe": 11,
-  "hemp_out_of_scope": 2,
+  "off_topic_or_product": 1,
+  "not_an_article": 1,
+  "fringe": 12,
+  "hemp_out_of_scope": 1,
   "near_duplicate": 1,
-  "carried_over_candidates": 2,
-  "below_threshold": 75
+  "carried_over_candidates": 3,
+  "below_threshold": 73
  },
  "note": "Selection is heuristic: it reads only title, summary, date and source.",
  "chosen": [
@@ -97,13 +98,7 @@
    "source_id": "mongabay",
    "group": "policy",
    "score": 8,
-   "parts": {
-    "evidence": 2,
-    "scale": 2,
-    "recency": 2,
-    "confirmation": 0,
-    "concreteness": 2
-   },
+   "parts": {},
    "confirmed_by": []
   },
   {
@@ -111,28 +106,28 @@
    "source_id": "mongabay",
    "group": "arch",
    "score": 7,
+   "parts": {},
+   "confirmed_by": []
+  },
+  {
+   "title": "Indonesia’s new packaging waste rules could boost reuse, but recycling remains the priority",
+   "source_id": "mongabay",
+   "group": "alt",
+   "score": 5,
    "parts": {
     "evidence": 2,
-    "scale": 2,
+    "scale": 0,
     "recency": 2,
     "confirmation": 0,
     "concreteness": 1
    },
    "confirmed_by": []
-  },
-  {
-   "title": "Nearly half of the world’s critical minerals agreements are secret",
-   "source_id": "mongabay",
-   "group": "policy",
-   "score": 5,
-   "parts": {},
-   "confirmed_by": []
   }
  ],
  "counts": {
-  "candidates": 534,
-  "after_filters": 77,
-  "eligible": 3,
+  "candidates": 525,
+  "after_filters": 75,
+  "eligible": 4,
   "chosen": 3
  }
 }
